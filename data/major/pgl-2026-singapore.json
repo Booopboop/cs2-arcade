@@ -1,0 +1,5164 @@
+{
+ "event": {
+  "page": "PGL/2026/Singapore",
+  "name": "PGL Major Singapore 2026",
+  "start": "2026-11-24",
+  "end": "2026-12-13"
+ },
+ "generatedAt": "2026-11-27T15:24:30.579Z",
+ "dataAsOf": "2026-11-27",
+ "model": {
+  "mode": "player",
+  "k": 12,
+  "scale": 300,
+  "init": {
+   "1": 1600,
+   "2": 1500,
+   "3": 1400
+  },
+  "holdout": {
+   "from": "2026-01-31",
+   "n": 731,
+   "logLoss": 0.6081417227797696,
+   "brier": 0.20982138842691983,
+   "accuracy": 0.6689466484268126
+  },
+  "series": 10040
+ },
+ "teams": [
+  {
+   "id": "MOUZ",
+   "short": "MOUZ",
+   "logo": "/major/logos/mouz.png",
+   "region": "Europe",
+   "rating": 1713,
+   "roster": [
+    {
+     "name": "Torzsi",
+     "rating": 1779
+    },
+    {
+     "name": "XertioN",
+     "rating": 1779
+    },
+    {
+     "name": "Spinx",
+     "rating": 1779
+    },
+    {
+     "name": "Xelex",
+     "rating": 1571
+    },
+    {
+     "name": "PR",
+     "rating": 1658
+    }
+   ],
+   "worldRank": 1,
+   "series": {
+    "w": 58,
+    "l": 29
+   },
+   "maps": {
+    "w": 130,
+    "l": 78
+   },
+   "tier1": {
+    "w": 56,
+    "l": 29
+   },
+   "lastPlayed": "2026-11-14",
+   "recent": [
+    {
+     "date": "2026-11-14",
+     "opponent": "Team Spirit",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Team Vitality",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "FUT Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "G2 Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-08",
+     "opponent": "The MongolZ",
+     "won": true,
+     "score": "3-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "BetBoom Team",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "PARIVISION",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "BetBoom Team",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "TYLOO",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Team Vitality",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Team Vitality",
+   "short": "Vitality",
+   "logo": "/major/logos/team-vitality.png",
+   "region": "Europe",
+   "rating": 1710,
+   "roster": [
+    {
+     "name": "ZywOo",
+     "rating": 1702
+    },
+    {
+     "name": "FlameZ",
+     "rating": 1702
+    },
+    {
+     "name": "Mezii",
+     "rating": 1716
+    },
+    {
+     "name": "Ropz",
+     "rating": 1702
+    },
+    {
+     "name": "ApEX",
+     "rating": 1727
+    }
+   ],
+   "worldRank": 2,
+   "series": {
+    "w": 62,
+    "l": 18
+   },
+   "maps": {
+    "w": 140,
+    "l": 51
+   },
+   "tier1": {
+    "w": 60,
+    "l": 17
+   },
+   "lastPlayed": "2026-11-13",
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "Team Falcons",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "Nemiga Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Natus Vincere",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Natus Vincere",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "FUT Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "The MongolZ",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "9z Team",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "FURIA",
+   "short": "FURIA",
+   "logo": "/major/logos/furia.png",
+   "region": "Americas",
+   "rating": 1701,
+   "roster": [
+    {
+     "name": "Yuurih",
+     "rating": 1700
+    },
+    {
+     "name": "KSCERATO",
+     "rating": 1700
+    },
+    {
+     "name": "FalleN",
+     "rating": 1700
+    },
+    {
+     "name": "Molodoy",
+     "rating": 1700
+    },
+    {
+     "name": "YEKINDAR",
+     "rating": 1709
+    }
+   ],
+   "worldRank": 3,
+   "series": {
+    "w": 59,
+    "l": 34
+   },
+   "maps": {
+    "w": 137,
+    "l": 100
+   },
+   "tier1": {
+    "w": 57,
+    "l": 33
+   },
+   "lastPlayed": "2026-11-15",
+   "recent": [
+    {
+     "date": "2026-11-15",
+     "opponent": "Team Spirit",
+     "won": true,
+     "score": "3-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-14",
+     "opponent": "Team Falcons",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Team Vitality",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "The MongolZ",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "Natus Vincere",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Nemiga Gaming",
+     "won": true,
+     "score": "3-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "MOUZ",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Team Spirit",
+   "short": "Spirit",
+   "logo": "/major/logos/team-spirit.png",
+   "region": "Europe",
+   "rating": 1667,
+   "roster": [
+    {
+     "name": "Magixx",
+     "rating": 1663
+    },
+    {
+     "name": "Zont1x",
+     "rating": 1704
+    },
+    {
+     "name": "Donk",
+     "rating": 1714
+    },
+    {
+     "name": "Sh1ro",
+     "rating": 1714
+    },
+    {
+     "name": "TN1R",
+     "rating": 1539
+    }
+   ],
+   "worldRank": 4,
+   "series": {
+    "w": 57,
+    "l": 19
+   },
+   "maps": {
+    "w": 121,
+    "l": 60
+   },
+   "tier1": {
+    "w": 53,
+    "l": 19
+   },
+   "lastPlayed": "2026-11-15",
+   "recent": [
+    {
+     "date": "2026-11-15",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-3",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-14",
+     "opponent": "MOUZ",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "FUT Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "FURIA",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "TYLOO",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Natus Vincere",
+   "short": "NAVI",
+   "logo": "/major/logos/natus-vincere.png",
+   "region": "Europe",
+   "rating": 1650,
+   "roster": [
+    {
+     "name": "B1t",
+     "rating": 1676
+    },
+    {
+     "name": "Aleksib",
+     "rating": 1676
+    },
+    {
+     "name": "IM",
+     "rating": 1676
+    },
+    {
+     "name": "W0nderful",
+     "rating": 1676
+    },
+    {
+     "name": "Makazze",
+     "rating": 1545
+    }
+   ],
+   "worldRank": 5,
+   "series": {
+    "w": 47,
+    "l": 32
+   },
+   "maps": {
+    "w": 108,
+    "l": 84
+   },
+   "tier1": {
+    "w": 47,
+    "l": 31
+   },
+   "lastPlayed": "2026-11-08",
+   "recent": [
+    {
+     "date": "2026-11-08",
+     "opponent": "BetBoom Team",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "The MongolZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "PARIVISION",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Team Falcons",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "B8",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Team Falcons",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "Team Spirit",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Nemiga Gaming",
+   "short": "Nemiga",
+   "logo": "/major/logos/nemiga-gaming.png",
+   "region": "Europe",
+   "rating": 1640,
+   "roster": [
+    {
+     "name": "KhaN",
+     "rating": 1657
+    },
+    {
+     "name": "SYPH0",
+     "rating": 1661
+    },
+    {
+     "name": "KaiR0N-",
+     "rating": 1601
+    },
+    {
+     "name": "Robo",
+     "rating": 1608
+    },
+    {
+     "name": "Xant3r",
+     "rating": 1674
+    }
+   ],
+   "worldRank": 6,
+   "series": {
+    "w": 80,
+    "l": 30
+   },
+   "maps": {
+    "w": 169,
+    "l": 83
+   },
+   "tier1": {
+    "w": 5,
+    "l": 3
+   },
+   "lastPlayed": "2026-10-31",
+   "recent": [
+    {
+     "date": "2026-10-31",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "2-3",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "Team Vitality",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "FUT Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "The MongolZ",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "DENDELE CS",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-10",
+     "opponent": "Iberian Soul",
+     "won": false,
+     "score": "1-2",
+     "tournament": "CCT Europe 2026 Series #10",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-08",
+     "opponent": "Lavked",
+     "won": true,
+     "score": "2-0",
+     "tournament": "CCT Europe 2026 Series #10",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "Team Falcons",
+   "short": "Falcons",
+   "logo": "/major/logos/team-falcons.png",
+   "region": "Europe",
+   "rating": 1633,
+   "roster": [
+    {
+     "name": "NiKo",
+     "rating": 1689
+    },
+    {
+     "name": "TeSeS",
+     "rating": 1689
+    },
+    {
+     "name": "M0NESY",
+     "rating": 1689
+    },
+    {
+     "name": "Kyousuke",
+     "rating": 1553
+    },
+    {
+     "name": "Karrigan",
+     "rating": 1546
+    }
+   ],
+   "worldRank": 7,
+   "series": {
+    "w": 49,
+    "l": 26
+   },
+   "maps": {
+    "w": 107,
+    "l": 76
+   },
+   "tier1": {
+    "w": 47,
+    "l": 25
+   },
+   "lastPlayed": "2026-11-14",
+   "recent": [
+    {
+     "date": "2026-11-14",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-18",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Aurora Gaming",
+   "short": "Aurora",
+   "logo": "/major/logos/aurora-gaming.png",
+   "region": "Europe",
+   "rating": 1629,
+   "roster": [
+    {
+     "name": "XANTARES",
+     "rating": 1640
+    },
+    {
+     "name": "Wicadia",
+     "rating": 1628
+    },
+    {
+     "name": "Woxic",
+     "rating": 1628
+    },
+    {
+     "name": "Jimpphat",
+     "rating": 1585
+    },
+    {
+     "name": "Kyxsan",
+     "rating": 1661
+    }
+   ],
+   "worldRank": 8,
+   "series": {
+    "w": 51,
+    "l": 37
+   },
+   "maps": {
+    "w": 117,
+    "l": 89
+   },
+   "tier1": {
+    "w": 44,
+    "l": 33
+   },
+   "lastPlayed": "2026-11-04",
+   "recent": [
+    {
+     "date": "2026-11-04",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Team Liquid",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Nemiga Gaming",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "The MongolZ",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-18",
+     "opponent": "Team Falcons",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "FUT Esports",
+   "short": "FUT",
+   "logo": "/major/logos/fut-esports.png",
+   "region": "Europe",
+   "rating": 1621,
+   "roster": [
+    {
+     "name": "Dem0n",
+     "rating": 1645
+    },
+    {
+     "name": "Krabeni",
+     "rating": 1632
+    },
+    {
+     "name": "Dziugss",
+     "rating": 1645
+    },
+    {
+     "name": "Xfl0ud",
+     "rating": 1540
+    },
+    {
+     "name": "SunPayus",
+     "rating": 1642
+    }
+   ],
+   "worldRank": 9,
+   "series": {
+    "w": 41,
+    "l": 27
+   },
+   "maps": {
+    "w": 97,
+    "l": 72
+   },
+   "tier1": {
+    "w": 28,
+    "l": 23
+   },
+   "lastPlayed": "2026-11-12",
+   "recent": [
+    {
+     "date": "2026-11-12",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "Team Spirit",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Nemiga Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Team Vitality",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "TYLOO",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-08-30",
+     "opponent": "IC Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-08-29",
+     "opponent": "Lynn Vision Gaming",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "Legacy",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "The MongolZ",
+   "short": "MongolZ",
+   "logo": "/major/logos/the-mongolz.png",
+   "region": "Asia",
+   "rating": 1615,
+   "roster": [
+    {
+     "name": "BLitz",
+     "rating": 1682
+    },
+    {
+     "name": "Techno4K",
+     "rating": 1699
+    },
+    {
+     "name": "910",
+     "rating": 1682
+    },
+    {
+     "name": "Cobrazera",
+     "rating": 1513
+    },
+    {
+     "name": "Nin9",
+     "rating": 1498
+    }
+   ],
+   "worldRank": 10,
+   "series": {
+    "w": 40,
+    "l": 31
+   },
+   "maps": {
+    "w": 87,
+    "l": 75
+   },
+   "tier1": {
+    "w": 28,
+    "l": 28
+   },
+   "lastPlayed": "2026-11-08",
+   "recent": [
+    {
+     "date": "2026-11-08",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-3",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "Natus Vincere",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "FURIA",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "Nemiga Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Aurora Gaming",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "BetBoom Team",
+   "short": "BB",
+   "logo": "/major/logos/betboom-team.png",
+   "region": "Europe",
+   "rating": 1612,
+   "roster": [
+    {
+     "name": "S1ren",
+     "rating": 1606
+    },
+    {
+     "name": "Zorte",
+     "rating": 1614
+    },
+    {
+     "name": "Magnojez",
+     "rating": 1639
+    },
+    {
+     "name": "Boombl4",
+     "rating": 1639
+    },
+    {
+     "name": "D1Ledez",
+     "rating": 1563
+    }
+   ],
+   "worldRank": 11,
+   "series": {
+    "w": 60,
+    "l": 34
+   },
+   "maps": {
+    "w": 123,
+    "l": 92
+   },
+   "tier1": {
+    "w": 26,
+    "l": 18
+   },
+   "lastPlayed": "2026-11-08",
+   "recent": [
+    {
+     "date": "2026-11-08",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "FURIA",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Aurora Gaming",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "9z Team",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Natus Vincere",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "Nemiga Gaming",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "100 Thieves",
+   "short": "100T",
+   "logo": "/major/logos/100-thieves.png",
+   "region": "Europe",
+   "rating": 1587,
+   "roster": [
+    {
+     "name": "Rain",
+     "rating": 1666
+    },
+    {
+     "name": "Poiii",
+     "rating": 1561
+    },
+    {
+     "name": "Sirah",
+     "rating": 1524
+    },
+    {
+     "name": "Dev1ce",
+     "rating": 1607
+    },
+    {
+     "name": "Gizmy",
+     "rating": 1576
+    }
+   ],
+   "worldRank": 12,
+   "series": {
+    "w": 57,
+    "l": 29
+   },
+   "maps": {
+    "w": 119,
+    "l": 70
+   },
+   "tier1": {
+    "w": 3,
+    "l": 4
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "M80",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "9z Team",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Imperial Esports",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Chinggis Warriors",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "Fnatic",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "PARIVISION",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "Eternal Fire",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "Wildcard",
+     "won": true,
+     "score": "2-0",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "BESTIA",
+     "won": true,
+     "score": "2-0",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "PARIVISION",
+   "short": "PV",
+   "logo": "/major/logos/parivision.png",
+   "region": "Europe",
+   "rating": 1578,
+   "roster": [
+    {
+     "name": "Jame",
+     "rating": 1614
+    },
+    {
+     "name": "XiELO",
+     "rating": 1597
+    },
+    {
+     "name": "Zweih",
+     "rating": 1526
+    },
+    {
+     "name": "FL1T",
+     "rating": 1641
+    },
+    {
+     "name": "HObbit",
+     "rating": 1513
+    }
+   ],
+   "worldRank": 14,
+   "series": {
+    "w": 46,
+    "l": 42
+   },
+   "maps": {
+    "w": 102,
+    "l": 100
+   },
+   "tier1": {
+    "w": 32,
+    "l": 34
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "Lynn Vision Gaming",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "FlyQuest",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "DENDELE CS",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-16",
+     "opponent": "HEROIC",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "33",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "1w Team",
+   "short": "The One",
+   "logo": "/major/logos/1w-team.png",
+   "region": "Europe",
+   "rating": 1575,
+   "roster": [
+    {
+     "name": "Nafany",
+     "rating": 1523
+    },
+    {
+     "name": "Ax1Le",
+     "rating": 1617
+    },
+    {
+     "name": "ArtFr0st",
+     "rating": 1620
+    },
+    {
+     "name": "Fame",
+     "rating": 1482
+    },
+    {
+     "name": "BELCHONOKK",
+     "rating": 1634
+    }
+   ],
+   "worldRank": 15,
+   "series": {
+    "w": 47,
+    "l": 28
+   },
+   "maps": {
+    "w": 94,
+    "l": 69
+   },
+   "tier1": {
+    "w": 3,
+    "l": 2
+   },
+   "lastPlayed": "2026-11-01",
+   "recent": [
+    {
+     "date": "2026-11-01",
+     "opponent": "HOTU",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Moscow Cyber Games 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "5star eSports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Moscow Cyber Games 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-09",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-06",
+     "opponent": "Team Spirit",
+     "won": true,
+     "score": "2-0",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-05",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-0",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "HEROIC",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Thunderpick World Championship 2026: Global Qualifier",
+     "tier": 2
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "B8",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026: European Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-11",
+     "opponent": "Ninjas in Pyjamas",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Thunderpick World Championship 2026: Global Qualifier",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "id": "G2 Esports",
+   "short": "G2",
+   "logo": "/major/logos/g2-esports.png",
+   "region": "Europe",
+   "rating": 1570,
+   "roster": [
+    {
+     "name": "HuNter-",
+     "rating": 1645
+    },
+    {
+     "name": "HeavyGod",
+     "rating": 1642
+    },
+    {
+     "name": "Matys",
+     "rating": 1518
+    },
+    {
+     "name": "NertZ",
+     "rating": 1553
+    },
+    {
+     "name": "R1nkle",
+     "rating": 1494
+    }
+   ],
+   "worldRank": 17,
+   "series": {
+    "w": 49,
+    "l": 42
+   },
+   "maps": {
+    "w": 113,
+    "l": 104
+   },
+   "tier1": {
+    "w": 38,
+    "l": 39
+   },
+   "lastPlayed": "2026-11-13",
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "opponent": "Team Falcons",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Team Spirit",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "MOUZ",
+     "won": true,
+     "score": "2-1",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "DENDELE CS",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Natus Vincere",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-06",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "1-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-05",
+     "opponent": "ShindeN",
+     "won": true,
+     "score": "2-0",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Ninjas in Pyjamas",
+   "short": "NIP",
+   "logo": "/major/logos/ninjas-in-pyjamas.png",
+   "region": "Europe",
+   "rating": 1567,
+   "roster": [
+    {
+     "name": "Sjuush",
+     "rating": 1631
+    },
+    {
+     "name": "XKacpersky",
+     "rating": 1507
+    },
+    {
+     "name": "Stavn",
+     "rating": 1682
+    },
+    {
+     "name": "Krimbo",
+     "rating": 1519
+    },
+    {
+     "name": "Adamb",
+     "rating": 1495
+    }
+   ],
+   "worldRank": 19,
+   "series": {
+    "w": 55,
+    "l": 45
+   },
+   "maps": {
+    "w": 120,
+    "l": 101
+   },
+   "tier1": {
+    "w": 9,
+    "l": 16
+   },
+   "lastPlayed": "2026-11-25",
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Lynn Vision Gaming",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "M80",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-19",
+     "opponent": "BIG",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Stake Ranked Episode 6",
+     "tier": 2
+    },
+    {
+     "date": "2026-11-18",
+     "opponent": "Luminosity Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Stake Ranked Episode 6",
+     "tier": 2
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "UNiTY esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Ranked Episode 6",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "MIBR",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "Team Liquid",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-15",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Team Liquid",
+   "short": "Liquid",
+   "logo": "/major/logos/team-liquid.png",
+   "region": "Americas",
+   "rating": 1567,
+   "roster": [
+    {
+     "name": "NAF",
+     "rating": 1531
+    },
+    {
+     "name": "EliGE",
+     "rating": 1556
+    },
+    {
+     "name": "MalbsMd",
+     "rating": 1638
+    },
+    {
+     "name": "Jorko",
+     "rating": 1551
+    },
+    {
+     "name": "JT",
+     "rating": 1561
+    }
+   ],
+   "worldRank": 18,
+   "series": {
+    "w": 44,
+    "l": 45
+   },
+   "maps": {
+    "w": 93,
+    "l": 94
+   },
+   "tier1": {
+    "w": 18,
+    "l": 29
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "Imperial Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "Ninjas in Pyjamas",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Wildcard",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "BC.Game Esports",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "TYLOO",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Aurora Gaming",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "MIBR",
+   "short": "MIBR",
+   "logo": "/major/logos/mibr.png",
+   "region": "Americas",
+   "rating": 1558,
+   "roster": [
+    {
+     "name": "Insani",
+     "rating": 1569
+    },
+    {
+     "name": "LNZ",
+     "rating": 1615
+    },
+    {
+     "name": "Venomzera",
+     "rating": 1525
+    },
+    {
+     "name": "Nqz",
+     "rating": 1544
+    },
+    {
+     "name": "Tomaszin",
+     "rating": 1538
+    }
+   ],
+   "worldRank": 20,
+   "series": {
+    "w": 50,
+    "l": 31
+   },
+   "maps": {
+    "w": 109,
+    "l": 72
+   },
+   "tier1": {
+    "w": 13,
+    "l": 15
+   },
+   "lastPlayed": "2026-10-30",
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Fnatic",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "IC Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Eternal Fire",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "Ninjas in Pyjamas",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "100 Thieves",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "Astralis",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-15",
+     "opponent": "BC.Game Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-15",
+     "opponent": "ENVY",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-15",
+     "opponent": "BC.Game Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "Eternal Fire",
+   "short": "EF",
+   "logo": "/major/logos/eternal-fire.png",
+   "region": "Europe",
+   "rating": 1553,
+   "roster": [
+    {
+     "name": "JottAAA",
+     "rating": 1660
+    },
+    {
+     "name": "Regali",
+     "rating": 1570
+    },
+    {
+     "name": "MisteM",
+     "rating": 1473
+    },
+    {
+     "name": "Kvem",
+     "rating": 1485
+    },
+    {
+     "name": "Soulfly",
+     "rating": 1576
+    }
+   ],
+   "worldRank": 22,
+   "series": {
+    "w": 74,
+    "l": 46
+   },
+   "maps": {
+    "w": 150,
+    "l": 115
+   },
+   "tier1": {
+    "w": 3,
+    "l": 1
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "M80",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "100 Thieves",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "DENDELE CS",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "FlyQuest",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-16",
+     "opponent": "Magic",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "33",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "Fnatic",
+     "won": true,
+     "score": "3-2",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "MIBR",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Astralis",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "id": "FlyQuest",
+   "short": "FLY",
+   "logo": "/major/logos/flyquest.png",
+   "region": "Asia",
+   "rating": 1546,
+   "roster": [
+    {
+     "name": "INS",
+     "rating": 1548
+    },
+    {
+     "name": "Vexite",
+     "rating": 1548
+    },
+    {
+     "name": "Nettik",
+     "rating": 1548
+    },
+    {
+     "name": "Jks",
+     "rating": 1619
+    },
+    {
+     "name": "AliStair",
+     "rating": 1465
+    }
+   ],
+   "worldRank": 24,
+   "series": {
+    "w": 29,
+    "l": 17
+   },
+   "maps": {
+    "w": 61,
+    "l": 31
+   },
+   "tier1": {
+    "w": 6,
+    "l": 8
+   },
+   "lastPlayed": "2026-11-25",
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "opponent": "Imperial Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "PARIVISION",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Eternal Fire",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "Alter Ego",
+     "won": true,
+     "score": "3-0",
+     "tournament": "DFRAG Invitational 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "Alter Ego",
+     "won": true,
+     "score": "2-0",
+     "tournament": "DFRAG Invitational 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "NEXVOID",
+     "won": true,
+     "score": "2-0",
+     "tournament": "DFRAG Invitational 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Rooster",
+     "won": true,
+     "score": "2-1",
+     "tournament": "DFRAG Invitational 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "StaQued",
+     "won": true,
+     "score": "2-0",
+     "tournament": "DFRAG Invitational 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-18",
+     "opponent": "NEXVOID",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Logitech G Pro Series 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "NEXVOID",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Logitech G Pro Series 2026",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "HEROIC",
+   "short": "HEROIC",
+   "logo": "/major/logos/heroic.png",
+   "region": "Europe",
+   "rating": 1546,
+   "roster": [
+    {
+     "name": "Nilo",
+     "rating": 1547
+    },
+    {
+     "name": "Chr1zN",
+     "rating": 1496
+    },
+    {
+     "name": "Susp",
+     "rating": 1554
+    },
+    {
+     "name": "Martinez",
+     "rating": 1469
+    },
+    {
+     "name": "Brollan",
+     "rating": 1664
+    }
+   ],
+   "worldRank": 25,
+   "series": {
+    "w": 56,
+    "l": 41
+   },
+   "maps": {
+    "w": 128,
+    "l": 95
+   },
+   "tier1": {
+    "w": 9,
+    "l": 22
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "Lynn Vision Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "M80",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Chinggis Warriors",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Imperial Esports",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "Magic",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-16",
+     "opponent": "PARIVISION",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "Magic",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Team Falcons",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "9z Team",
+   "short": "9z",
+   "logo": "/major/logos/9z-team.png",
+   "region": "Americas",
+   "rating": 1541,
+   "roster": [
+    {
+     "name": "Max",
+     "rating": 1562
+    },
+    {
+     "name": "HUASOPEEK",
+     "rating": 1562
+    },
+    {
+     "name": "Luchov",
+     "rating": 1517
+    },
+    {
+     "name": "Dgt",
+     "rating": 1567
+    },
+    {
+     "name": "History",
+     "rating": 1494
+    }
+   ],
+   "worldRank": 26,
+   "series": {
+    "w": 56,
+    "l": 36
+   },
+   "maps": {
+    "w": 127,
+    "l": 93
+   },
+   "tier1": {
+    "w": 16,
+    "l": 26
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "DENDELE CS",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "M80",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Lynn Vision Gaming",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "TYLOO",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "TYLOO",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Team Vitality",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "Aurora Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Legacy",
+   "short": "Legacy",
+   "logo": "/major/logos/legacy.png",
+   "region": "Americas",
+   "rating": 1538,
+   "roster": [
+    {
+     "name": "Latto",
+     "rating": 1600
+    },
+    {
+     "name": "Dumau",
+     "rating": 1600
+    },
+    {
+     "name": "ArT",
+     "rating": 1552
+    },
+    {
+     "name": "Try",
+     "rating": 1419
+    },
+    {
+     "name": "Ksloks",
+     "rating": 1519
+    }
+   ],
+   "worldRank": 27,
+   "series": {
+    "w": 41,
+    "l": 36
+   },
+   "maps": {
+    "w": 100,
+    "l": 82
+   },
+   "tier1": {
+    "w": 33,
+    "l": 30
+   },
+   "lastPlayed": "2026-11-12",
+   "recent": [
+    {
+     "date": "2026-11-12",
+     "opponent": "Team Falcons",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "BLAST Rivals Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "B8",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "The MongolZ",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "The MongolZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Team Liquid",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "DENDELE CS",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Nemiga Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-15",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Thunderpick World Championship 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "M80",
+   "short": "M80",
+   "logo": "/major/logos/m80.png",
+   "region": "Americas",
+   "rating": 1524,
+   "roster": [
+    {
+     "name": "Swisher",
+     "rating": 1530
+    },
+    {
+     "name": "Slaxz-",
+     "rating": 1537
+    },
+    {
+     "name": "S1n",
+     "rating": 1537
+    },
+    {
+     "name": "Lake",
+     "rating": 1530
+    },
+    {
+     "name": "JBa",
+     "rating": 1486
+    }
+   ],
+   "worldRank": 30,
+   "series": {
+    "w": 45,
+    "l": 37
+   },
+   "maps": {
+    "w": 90,
+    "l": 76
+   },
+   "tier1": {
+    "w": 13,
+    "l": 24
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "9z Team",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Ninjas in Pyjamas",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-07",
+     "opponent": "Team Spirit",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-06",
+     "opponent": "Legacy",
+     "won": true,
+     "score": "2-1",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-05",
+     "opponent": "TYLOO",
+     "won": true,
+     "score": "2-1",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "BetBoom Team",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "MOUZ",
+     "won": false,
+     "score": "0-2",
+     "tournament": "ESL Pro League Season 24",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Imperial Esports",
+   "short": "Imperial",
+   "logo": "/major/logos/imperial-esports.png",
+   "region": "Americas",
+   "rating": 1523,
+   "roster": [
+    {
+     "name": "VINI",
+     "rating": 1524
+    },
+    {
+     "name": "Noway",
+     "rating": 1524
+    },
+    {
+     "name": "Chelo",
+     "rating": 1514
+    },
+    {
+     "name": "Decenty",
+     "rating": 1422
+    },
+    {
+     "name": "Saadzin",
+     "rating": 1631
+    }
+   ],
+   "worldRank": 31,
+   "series": {
+    "w": 51,
+    "l": 31
+   },
+   "maps": {
+    "w": 109,
+    "l": 77
+   },
+   "tier1": {
+    "w": 8,
+    "l": 6
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "Wildcard",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "Team Liquid",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "FlyQuest",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "100 Thieves",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "Fluxo W7M",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026: South American Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-11",
+     "opponent": "DENDELE CS",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026: South American Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-10",
+     "opponent": "PaiN Gaming",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026: South American Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "Galorys",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Masters Bucharest 2026: South American Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-06",
+     "opponent": "Bounty Hunters Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "CCT South America 2026 Series #5",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "FaZe Clan",
+   "short": "FaZe",
+   "logo": "/major/logos/faze-clan.png",
+   "region": "Europe",
+   "rating": 1521,
+   "roster": [
+    {
+     "name": "Frozen",
+     "rating": 1607
+    },
+    {
+     "name": "Jcobbb",
+     "rating": 1417
+    },
+    {
+     "name": "Twistzz",
+     "rating": 1579
+    },
+    {
+     "name": "JBOEN",
+     "rating": 1460
+    },
+    {
+     "name": "Neityu",
+     "rating": 1540
+    }
+   ],
+   "worldRank": 36,
+   "series": {
+    "w": 35,
+    "l": 42
+   },
+   "maps": {
+    "w": 85,
+    "l": 91
+   },
+   "tier1": {
+    "w": 19,
+    "l": 26
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "HEROIC",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "BC.Game Esports",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Wildcard",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "HEROIC",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "Fnatic",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Cluj-Napoca 2027: Closed Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "Team Falcons",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "B8",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Tesla Cup 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "GamerLegion",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Tesla Cup 2026",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "Lynn Vision Gaming",
+   "short": "LVG",
+   "logo": "/major/logos/lynn-vision-gaming.png",
+   "region": "Asia",
+   "rating": 1513,
+   "roster": [
+    {
+     "name": "Westmelon",
+     "rating": 1513
+    },
+    {
+     "name": "Z4kr",
+     "rating": 1513
+    },
+    {
+     "name": "EmiliaQAQ",
+     "rating": 1513
+    },
+    {
+     "name": "Starry",
+     "rating": 1513
+    },
+    {
+     "name": "C4LLM3SU3",
+     "rating": 1513
+    }
+   ],
+   "worldRank": 42,
+   "series": {
+    "w": 27,
+    "l": 21
+   },
+   "maps": {
+    "w": 54,
+    "l": 40
+   },
+   "tier1": {
+    "w": 7,
+    "l": 11
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "HEROIC",
+     "won": true,
+     "score": "2-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "Wildcard",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Ninjas in Pyjamas",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "9z Team",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "DEPO",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Intel Extreme Masters Beijing 2026: Asian Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "NEXVOID",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Intel Extreme Masters Beijing 2026: Asian Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "Rare Atom",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Intel Extreme Masters Beijing 2026: Asian Qualifier",
+     "tier": 3
+    },
+    {
+     "date": "2026-08-29",
+     "opponent": "FUT Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "Team Falcons",
+     "won": false,
+     "score": "1-2",
+     "tournament": "BLAST Open Fall 2026",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "id": "Astralis",
+   "short": "Astralis",
+   "logo": "/major/logos/astralis.png",
+   "region": "Europe",
+   "rating": 1510,
+   "roster": [
+    {
+     "name": "Staehr",
+     "rating": 1580
+    },
+    {
+     "name": "Phzy",
+     "rating": 1626
+    },
+    {
+     "name": "Ryu",
+     "rating": 1470
+    },
+    {
+     "name": "Siuhy",
+     "rating": 1450
+    },
+    {
+     "name": "Anlelele",
+     "rating": 1425
+    }
+   ],
+   "worldRank": 44,
+   "series": {
+    "w": 45,
+    "l": 34
+   },
+   "maps": {
+    "w": 101,
+    "l": 90
+   },
+   "tier1": {
+    "w": 24,
+    "l": 25
+   },
+   "lastPlayed": "2026-10-29",
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "IC Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "Magic",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Fnatic",
+     "won": false,
+     "score": "0-2",
+     "tournament": "Stake Ranked Episode 5",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "MIBR",
+     "won": false,
+     "score": "1-2",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-14",
+     "opponent": "HOTU",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-14",
+     "opponent": "Sashi Esport",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Pulse Beat III",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "Nemiga Gaming",
+     "won": true,
+     "score": "3-1",
+     "tournament": "Stake Ranked Episode 4",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "Luminosity Gaming",
+     "won": true,
+     "score": "2-1",
+     "tournament": "Stake Ranked Episode 4",
+     "tier": 2
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Fnatic",
+     "won": true,
+     "score": "2-0",
+     "tournament": "Stake Ranked Episode 4",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "id": "BC.Game Esports",
+   "short": "GOSH",
+   "logo": "/major/logos/bc-game-esports.png",
+   "region": "Asia",
+   "rating": 1507,
+   "roster": [
+    {
+     "name": "S1mple",
+     "rating": 1512
+    },
+    {
+     "name": "Senzu",
+     "rating": 1536
+    },
+    {
+     "name": "Magisk",
+     "rating": 1523
+    },
+    {
+     "name": "Mzinho",
+     "rating": 1586
+    },
+    {
+     "name": "Asap",
+     "rating": 1380
+    }
+   ],
+   "worldRank": 46,
+   "series": {
+    "w": 20,
+    "l": 29
+   },
+   "maps": {
+    "w": 40,
+    "l": 53
+   },
+   "tier1": {
+    "w": 2,
+    "l": 10
+   },
+   "lastPlayed": "2026-11-25",
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "opponent": "Chinggis Warriors",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "FaZe Clan",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Team Liquid",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-22",
+     "opponent": "JiJieHao",
+     "won": false,
+     "score": "0-2",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-22",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "2-0",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "1-2",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "Nexus Gaming",
+     "won": true,
+     "score": "2-1",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "BBL Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "WhiteBIT Team",
+     "won": true,
+     "score": "1-0",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "Drama Esports",
+     "won": true,
+     "score": "1-0",
+     "tournament": "DraculaN Season 7",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "Wildcard",
+   "short": "Wildcard",
+   "logo": "/major/logos/wildcard.png",
+   "region": "Americas",
+   "rating": 1505,
+   "roster": [
+    {
+     "name": "Reck",
+     "rating": 1567
+    },
+    {
+     "name": "HexT",
+     "rating": 1464
+    },
+    {
+     "name": "NEMANHA",
+     "rating": 1501
+    },
+    {
+     "name": "Cxzi",
+     "rating": 1563
+    },
+    {
+     "name": "Fr3nd",
+     "rating": 1429
+    }
+   ],
+   "worldRank": 48,
+   "series": {
+    "w": 32,
+    "l": 26
+   },
+   "maps": {
+    "w": 68,
+    "l": 58
+   },
+   "tier1": {
+    "w": 2,
+    "l": 5
+   },
+   "lastPlayed": "2026-11-27",
+   "recent": [
+    {
+     "date": "2026-11-27",
+     "opponent": "Imperial Esports",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "Chinggis Warriors",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "Lynn Vision Gaming",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Team Liquid",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "FaZe Clan",
+     "won": true,
+     "score": "1-0",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "0-2",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "BARCA esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "NRG",
+     "won": true,
+     "score": "2-1",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Hacha Esports",
+     "won": true,
+     "score": "2-0",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "BESTIA",
+     "won": false,
+     "score": "1-2",
+     "tournament": "FiReSPORTS Last Chance 2026",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "DENDELE CS",
+   "short": "DENDELE",
+   "logo": "/major/logos/dendele-cs.png",
+   "region": "Americas",
+   "rating": 1499,
+   "roster": [
+    {
+     "name": "Gafolo",
+     "rating": 1499
+    },
+    {
+     "name": "Rdnzao",
+     "rating": 1499
+    },
+    {
+     "name": "Doc",
+     "rating": 1499
+    },
+    {
+     "name": "Koala",
+     "rating": 1499
+    },
+    {
+     "name": "Maxxkor",
+     "rating": 1497
+    }
+   ],
+   "worldRank": 54,
+   "series": {
+    "w": 47,
+    "l": 35
+   },
+   "maps": {
+    "w": 110,
+    "l": 85
+   },
+   "tier1": {
+    "w": 2,
+    "l": 11
+   },
+   "lastPlayed": "2026-11-25",
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "opponent": "9z Team",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Eternal Fire",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "PARIVISION",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-27",
+     "opponent": "Nemiga Gaming",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "G2 Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "Legacy",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "FURIA",
+     "won": false,
+     "score": "0-2",
+     "tournament": "PGL Masters Bucharest 2026",
+     "tier": 1
+    },
+    {
+     "date": "2026-09-27",
+     "opponent": "M80",
+     "won": false,
+     "score": "1-2",
+     "tournament": "iBUYPOWER Masters fl0m's Mythical LAN 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "Wildcard",
+     "won": false,
+     "score": "1-2",
+     "tournament": "iBUYPOWER Masters fl0m's Mythical LAN 2026",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "M80",
+     "won": true,
+     "score": "2-0",
+     "tournament": "iBUYPOWER Masters fl0m's Mythical LAN 2026",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "id": "Chinggis Warriors",
+   "short": "CW",
+   "logo": "/major/logos/chinggis-warriors.png",
+   "region": "Asia",
+   "rating": 1459,
+   "roster": [
+    {
+     "name": "ROUX",
+     "rating": 1465
+    },
+    {
+     "name": "Cool4st",
+     "rating": 1497
+    },
+    {
+     "name": "Sk0R",
+     "rating": 1465
+    },
+    {
+     "name": "Fury5k",
+     "rating": 1476
+    },
+    {
+     "name": "Tikuak",
+     "rating": 1394
+    }
+   ],
+   "worldRank": 84,
+   "series": {
+    "w": 14,
+    "l": 11
+   },
+   "maps": {
+    "w": 28,
+    "l": 25
+   },
+   "tier1": {
+    "w": 1,
+    "l": 3
+   },
+   "lastPlayed": "2026-11-26",
+   "recent": [
+    {
+     "date": "2026-11-26",
+     "opponent": "Wildcard",
+     "won": false,
+     "score": "1-2",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "BC.Game Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "HEROIC",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "100 Thieves",
+     "won": false,
+     "score": "0-1",
+     "tournament": "PGL Major Singapore 2026 · Stage 1",
+     "tier": 1
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "5star eSports",
+     "won": false,
+     "score": "0-2",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "Rare Atom",
+     "won": true,
+     "score": "2-1",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "NEXVOID",
+     "won": true,
+     "score": "2-0",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "The Huns Esports",
+     "won": true,
+     "score": "2-1",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "Just Swing (Chinese team)",
+     "won": true,
+     "score": "2-0",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "5star eSports",
+     "won": false,
+     "score": "0-2",
+     "tournament": "GGMedia Challenger Series Season 2",
+     "tier": 3
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "s1",
+   "name": "Stage 1",
+   "seeds": [
+    "Ninjas in Pyjamas",
+    "PARIVISION",
+    "HEROIC",
+    "FaZe Clan",
+    "Team Liquid",
+    "Eternal Fire",
+    "100 Thieves",
+    "9z Team",
+    "M80",
+    "DENDELE CS",
+    "Imperial Esports",
+    "Wildcard",
+    "BC.Game Esports",
+    "FlyQuest",
+    "Chinggis Warriors",
+    "Lynn Vision Gaming"
+   ],
+   "allBo3": false
+  },
+  {
+   "id": "s2",
+   "name": "Stage 2",
+   "seeds": [
+    "FUT Esports",
+    "Nemiga Gaming",
+    "G2 Esports",
+    "1w Team",
+    "Natus Vincere",
+    "Astralis",
+    "The MongolZ",
+    "MIBR",
+    "FlyQuest",
+    "Ninjas in Pyjamas",
+    "Team Liquid",
+    "Eternal Fire",
+    "PARIVISION",
+    "Imperial Esports",
+    "Lynn Vision Gaming",
+    "100 Thieves"
+   ],
+   "allBo3": false
+  },
+  {
+   "id": "s3",
+   "name": "Stage 3",
+   "seeds": [
+    "MOUZ",
+    "Team Vitality",
+    "FURIA",
+    "Aurora Gaming",
+    "Team Spirit",
+    "BetBoom Team",
+    "Team Falcons",
+    "Legacy",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "allBo3": true
+  }
+ ],
+ "actual": [
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "HEROIC",
+   "b": "Imperial Esports",
+   "winner": "Imperial Esports",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "9z Team",
+   "b": "Lynn Vision Gaming",
+   "winner": "Lynn Vision Gaming",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "Ninjas in Pyjamas",
+   "b": "M80",
+   "winner": "Ninjas in Pyjamas",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "100 Thieves",
+   "b": "Chinggis Warriors",
+   "winner": "100 Thieves",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "Team Liquid",
+   "b": "BC.Game Esports",
+   "winner": "Team Liquid",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "PARIVISION",
+   "b": "DENDELE CS",
+   "winner": "PARIVISION",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "FaZe Clan",
+   "b": "Wildcard",
+   "winner": "Wildcard",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 1,
+   "a": "Eternal Fire",
+   "b": "FlyQuest",
+   "winner": "FlyQuest",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "HEROIC",
+   "b": "Chinggis Warriors",
+   "winner": "HEROIC",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "Ninjas in Pyjamas",
+   "b": "Lynn Vision Gaming",
+   "winner": "Ninjas in Pyjamas",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "9z Team",
+   "b": "M80",
+   "winner": "M80",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "100 Thieves",
+   "b": "Imperial Esports",
+   "winner": "Imperial Esports",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "Eternal Fire",
+   "b": "DENDELE CS",
+   "winner": "Eternal Fire",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "PARIVISION",
+   "b": "FlyQuest",
+   "winner": "FlyQuest",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "Team Liquid",
+   "b": "Wildcard",
+   "winner": "Team Liquid",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 2,
+   "a": "FaZe Clan",
+   "b": "BC.Game Esports",
+   "winner": "FaZe Clan",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "HEROIC",
+   "b": "M80",
+   "winner": "M80",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "Eternal Fire",
+   "b": "100 Thieves",
+   "winner": "Eternal Fire",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "Wildcard",
+   "b": "Lynn Vision Gaming",
+   "winner": "Lynn Vision Gaming",
+   "score": [
+    0,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "PARIVISION",
+   "b": "FaZe Clan",
+   "winner": "PARIVISION",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "9z Team",
+   "b": "DENDELE CS",
+   "winner": "9z Team",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "Imperial Esports",
+   "b": "FlyQuest",
+   "winner": "FlyQuest",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "BC.Game Esports",
+   "b": "Chinggis Warriors",
+   "winner": "Chinggis Warriors",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 3,
+   "a": "Ninjas in Pyjamas",
+   "b": "Team Liquid",
+   "winner": "Ninjas in Pyjamas",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "HEROIC",
+   "b": "FaZe Clan",
+   "winner": "HEROIC",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "M80",
+   "b": "Eternal Fire",
+   "winner": "Eternal Fire",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "Lynn Vision Gaming",
+   "b": "PARIVISION",
+   "winner": "PARIVISION",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "100 Thieves",
+   "b": "9z Team",
+   "winner": "100 Thieves",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "Imperial Esports",
+   "b": "Team Liquid",
+   "winner": "Team Liquid",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 4,
+   "a": "Wildcard",
+   "b": "Chinggis Warriors",
+   "winner": "Wildcard",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 5,
+   "a": "Lynn Vision Gaming",
+   "b": "HEROIC",
+   "winner": "Lynn Vision Gaming",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 5,
+   "a": "Imperial Esports",
+   "b": "Wildcard",
+   "winner": "Imperial Esports",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "stage": "s1",
+   "round": 5,
+   "a": "M80",
+   "b": "100 Thieves",
+   "winner": "100 Thieves",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "FUT Esports",
+   "b": "FlyQuest",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "The MongolZ",
+   "b": "Lynn Vision Gaming",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Nemiga Gaming",
+   "b": "Ninjas in Pyjamas",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Astralis",
+   "b": "Imperial Esports",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "G2 Esports",
+   "b": "Team Liquid",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "1w Team",
+   "b": "Eternal Fire",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Natus Vincere",
+   "b": "PARIVISION",
+   "winner": null
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "MIBR",
+   "b": "100 Thieves",
+   "winner": null
+  }
+ ],
+ "schedule": [
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "FUT Esports",
+   "b": "FlyQuest",
+   "date": "2026-11-28 04:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "The MongolZ",
+   "b": "Lynn Vision Gaming",
+   "date": "2026-11-28 04:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Nemiga Gaming",
+   "b": "Ninjas in Pyjamas",
+   "date": "2026-11-28 05:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Astralis",
+   "b": "Imperial Esports",
+   "date": "2026-11-28 05:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "G2 Esports",
+   "b": "Team Liquid",
+   "date": "2026-11-28 06:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "1w Team",
+   "b": "Eternal Fire",
+   "date": "2026-11-28 06:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "Natus Vincere",
+   "b": "PARIVISION",
+   "date": "2026-11-28 07:00:00"
+  },
+  {
+   "stage": "s2",
+   "round": 1,
+   "a": "MIBR",
+   "b": "100 Thieves",
+   "date": "2026-11-28 07:00:00"
+  }
+ ],
+ "games": [
+  {
+   "stage": "s1",
+   "a": "HEROIC",
+   "b": "Imperial Esports",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 6,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "9z Team",
+   "b": "Lynn Vision Gaming",
+   "live": false,
+   "maps": [
+    {
+     "map": "Inferno",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Ninjas in Pyjamas",
+   "b": "M80",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 10,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "100 Thieves",
+   "b": "Chinggis Warriors",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Team Liquid",
+   "b": "BC.Game Esports",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 13,
+     "sb": 1,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "PARIVISION",
+   "b": "DENDELE CS",
+   "live": false,
+   "maps": [
+    {
+     "map": "Ancient",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "FaZe Clan",
+   "b": "Wildcard",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 9,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Eternal Fire",
+   "b": "FlyQuest",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 7,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "HEROIC",
+   "b": "Chinggis Warriors",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Ninjas in Pyjamas",
+   "b": "Lynn Vision Gaming",
+   "live": false,
+   "maps": [
+    {
+     "map": "Ancient",
+     "sa": 13,
+     "sb": 10,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "9z Team",
+   "b": "M80",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 8,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "100 Thieves",
+   "b": "Imperial Esports",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Eternal Fire",
+   "b": "DENDELE CS",
+   "live": false,
+   "maps": [
+    {
+     "map": "Anubis",
+     "sa": 13,
+     "sb": 8,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "PARIVISION",
+   "b": "FlyQuest",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 9,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Team Liquid",
+   "b": "Wildcard",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 8,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "FaZe Clan",
+   "b": "BC.Game Esports",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "HEROIC",
+   "b": "M80",
+   "live": false,
+   "maps": [
+    {
+     "map": "Inferno",
+     "sa": 10,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Eternal Fire",
+   "b": "100 Thieves",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Wildcard",
+   "b": "Lynn Vision Gaming",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 8,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "PARIVISION",
+   "b": "FaZe Clan",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 10,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "9z Team",
+   "b": "DENDELE CS",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 5,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 13,
+     "sb": 7,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Imperial Esports",
+   "b": "FlyQuest",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 9,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "BC.Game Esports",
+   "b": "Chinggis Warriors",
+   "live": false,
+   "maps": [
+    {
+     "map": "Ancient",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    },
+    {
+     "map": "Nuke",
+     "sa": 10,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Ninjas in Pyjamas",
+   "b": "Team Liquid",
+   "live": false,
+   "maps": [
+    {
+     "map": "Inferno",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    },
+    {
+     "map": "Ancient",
+     "sa": 13,
+     "sb": 8,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "HEROIC",
+   "b": "FaZe Clan",
+   "live": false,
+   "maps": [
+    {
+     "map": "Mirage",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    },
+    {
+     "map": "Ancient",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Nuke",
+     "sa": 13,
+     "sb": 3,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "M80",
+   "b": "Eternal Fire",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    },
+    {
+     "map": "Anubis",
+     "sa": 3,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 4,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Lynn Vision Gaming",
+   "b": "PARIVISION",
+   "live": false,
+   "maps": [
+    {
+     "map": "Ancient",
+     "sa": 7,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Dust II",
+     "sa": 10,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "100 Thieves",
+   "b": "9z Team",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 5,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    },
+    {
+     "map": "Ancient",
+     "sa": 13,
+     "sb": 5,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Imperial Esports",
+   "b": "Team Liquid",
+   "live": false,
+   "maps": [
+    {
+     "map": "Anubis",
+     "sa": 7,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 13,
+     "sb": 16,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Wildcard",
+   "b": "Chinggis Warriors",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 7,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Nuke",
+     "sa": 19,
+     "sb": 16,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Lynn Vision Gaming",
+   "b": "HEROIC",
+   "live": false,
+   "maps": [
+    {
+     "map": "Nuke",
+     "sa": 13,
+     "sb": 11,
+     "done": true
+    },
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 6,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "Imperial Esports",
+   "b": "Wildcard",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 13,
+     "sb": 11,
+     "done": true
+    },
+    {
+     "map": "Mirage",
+     "sa": 11,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Cache",
+     "sa": 13,
+     "sb": 8,
+     "done": true
+    }
+   ]
+  },
+  {
+   "stage": "s1",
+   "a": "M80",
+   "b": "100 Thieves",
+   "live": false,
+   "maps": [
+    {
+     "map": "Dust II",
+     "sa": 6,
+     "sb": 13,
+     "done": true
+    },
+    {
+     "map": "Inferno",
+     "sa": 13,
+     "sb": 10,
+     "done": true
+    },
+    {
+     "map": "Mirage",
+     "sa": 5,
+     "sb": 13,
+     "done": true
+    }
+   ]
+  }
+ ]
+}

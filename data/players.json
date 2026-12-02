@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "1eer",
+    "name": "1eeR",
+    "team": "Ex-RUBY",
+    "nationality": "BY",
+    "age": 24,
+    "role": "Support",
+    "majorAppearances": 1
+  },
+  {
+    "id": "910",
+    "name": "910",
+    "team": "The MongolZ",
+    "nationality": "MN",
+    "age": 24,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "acor",
+    "name": "acoR",
+    "team": "Sashi Esport",
+    "nationality": "DK",
+    "age": 29,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "aerial",
+    "name": "Aerial",
+    "team": "Free Agent",
+    "nationality": "FI",
+    "age": 33,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "aleksib",
+    "name": "Aleksib",
+    "team": "Natus Vincere",
+    "nationality": "FI",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 10
+  },
+  {
+    "id": "alex",
+    "name": "alex",
+    "team": "Iberian Soul",
+    "nationality": "ES",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "alex666",
+    "name": "alex666",
+    "team": "B8",
+    "nationality": "UA",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "alistair",
+    "name": "aliStair",
+    "team": "THUNDERdOWNUNDER",
+    "nationality": "AU",
+    "age": 28,
+    "role": "AWPer",
+    "majorAppearances": 6
+  },
+  {
+    "id": "almazer",
+    "name": "almazer",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "amanek",
+    "name": "AMANEK",
+    "team": "Hermine Esports Club",
+    "nationality": "FR",
+    "age": 33,
+    "role": "Support",
+    "majorAppearances": 2
+  },
+  {
+    "id": "apex",
+    "name": "apEX",
+    "team": "Team Vitality",
+    "nationality": "FR",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 21
+  },
+  {
+    "id": "art",
+    "name": "arT",
+    "team": "Legacy",
+    "nationality": "BR",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 10
+  },
+  {
+    "id": "artfr0st",
+    "name": "ArtFr0st",
+    "team": "1w Team",
+    "nationality": "RU",
+    "age": 24,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "autimatic",
+    "name": "autimatic",
+    "team": "Without a Roof",
+    "nationality": "US",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "ax1le",
+    "name": "Ax1Le",
+    "team": "1w Team",
+    "nationality": "RU",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "b0rup",
+    "name": "b0RUP",
+    "team": "MASONIC",
+    "nationality": "DK",
+    "age": 26,
+    "role": "Support",
+    "majorAppearances": 0
+  },
+  {
+    "id": "b1t",
+    "name": "b1t",
+    "team": "Natus Vincere",
+    "nationality": "UA",
+    "age": 23,
+    "role": "Support",
+    "majorAppearances": 9
+  },
+  {
+    "id": "beastik",
+    "name": "beastik",
+    "team": "SINNERS Esports",
+    "nationality": "CZ",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "belchonokk",
+    "name": "BELCHONOKK",
+    "team": "1w Team",
+    "nationality": "RU",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "biguzera",
+    "name": "biguzera",
+    "team": "PaiN Gaming",
+    "nationality": "BR",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "blamef",
+    "name": "blameF",
+    "team": "BIG",
+    "nationality": "DK",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "blitz",
+    "name": "bLitz",
+    "team": "The MongolZ",
+    "nationality": "MN",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 8
+  },
+  {
+    "id": "blocker",
+    "name": "blocker",
+    "team": "Free Agent",
+    "nationality": "BG",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "bntet",
+    "name": "BnTeT",
+    "team": "Alter Ego",
+    "nationality": "ID",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "bodyy",
+    "name": "bodyy",
+    "team": "OG",
+    "nationality": "FR",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "bondik",
+    "name": "bondik",
+    "team": "Free Agent",
+    "nationality": "UA",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "boombl4",
+    "name": "Boombl4",
+    "team": "BetBoom Team",
+    "nationality": "RU",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 10
+  },
+  {
+    "id": "br0",
+    "name": "br0",
+    "team": "Eternal Fire",
+    "nationality": "DK",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "brehze",
+    "name": "Brehze",
+    "team": "Without a Roof",
+    "nationality": "US",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "brnz4n",
+    "name": "brnz4n",
+    "team": "MIBR",
+    "nationality": "BR",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "broky",
+    "name": "broky",
+    "team": "FaZe Clan",
+    "nationality": "LV",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 7
+  },
+  {
+    "id": "brollan",
+    "name": "Brollan",
+    "team": "HEROIC",
+    "nationality": "SE",
+    "age": 24,
+    "role": "IGL",
+    "majorAppearances": 9
+  },
+  {
+    "id": "buster",
+    "name": "buster",
+    "team": "DEPO",
+    "nationality": "KZ",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "buzz",
+    "name": "Buzz",
+    "team": "Free Agent",
+    "nationality": "DK",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "byali",
+    "name": "byali",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "bymas",
+    "name": "Bymas",
+    "team": "Luminosity Gaming",
+    "nationality": "LT",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "cadian",
+    "name": "cadiaN",
+    "team": "OG",
+    "nationality": "DK",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "calyx",
+    "name": "Calyx",
+    "team": "Free Agent",
+    "nationality": "TR",
+    "age": 28,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "cerq",
+    "name": "CeRq",
+    "team": "Without a Roof",
+    "nationality": "BG",
+    "age": 26,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "chelo",
+    "name": "chelo",
+    "team": "Imperial Esports",
+    "nationality": "BR",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "chopper",
+    "name": "chopper",
+    "team": "Team Spirit",
+    "nationality": "RU",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 11
+  },
+  {
+    "id": "cmtry",
+    "name": "cmtry",
+    "team": "FUT Esports",
+    "nationality": "UA",
+    "age": 18,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "coldzera",
+    "name": "coldzera",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "cruc1al",
+    "name": "CRUC1AL",
+    "team": "Free Agent",
+    "nationality": "NL",
+    "age": 29,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "cxzi",
+    "name": "Cxzi",
+    "team": "Wildcard",
+    "nationality": "US",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "d1ledez",
+    "name": "d1Ledez",
+    "team": "BetBoom Team",
+    "nationality": "RU",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "dav1deus",
+    "name": "dav1deuS",
+    "team": "Fluxo W7M",
+    "nationality": "CL",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "dav1g",
+    "name": "dav1g",
+    "team": "Iberian Soul",
+    "nationality": "ES",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "degster",
+    "name": "degster",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "deko",
+    "name": "deko",
+    "team": "Aurora Gaming",
+    "nationality": "RU",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "dem0n",
+    "name": "dem0n",
+    "team": "FUT Esports",
+    "nationality": "UA",
+    "age": 18,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "demqq",
+    "name": "DemQQ",
+    "team": "Free Agent",
+    "nationality": "UA",
+    "age": 25,
+    "role": "Support",
+    "majorAppearances": 1
+  },
+  {
+    "id": "dennyslaw",
+    "name": "dennyslaw",
+    "team": "Free Agent",
+    "nationality": "BG",
+    "age": 26,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "dev1ce",
+    "name": "dev1ce",
+    "team": "100 Thieves",
+    "nationality": "DK",
+    "age": 30,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "dexter",
+    "name": "dexter",
+    "team": "THUNDERdOWNUNDER",
+    "nationality": "AU",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "dgt",
+    "name": "dgt",
+    "team": "9z Team",
+    "nationality": "UY",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "djoko",
+    "name": "Djoko",
+    "team": "GenOne",
+    "nationality": "FR",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "donk",
+    "name": "donk",
+    "team": "Team Spirit",
+    "nationality": "RU",
+    "age": 19,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "draken",
+    "name": "draken",
+    "team": "Johnny Speeds",
+    "nationality": "SE",
+    "age": 30,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "drop",
+    "name": "drop",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 22,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "dumau",
+    "name": "dumau",
+    "team": "Legacy",
+    "nationality": "BR",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "dycha",
+    "name": "dycha",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "dziugss",
+    "name": "dziugss",
+    "team": "FUT Esports",
+    "nationality": "LT",
+    "age": 17,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "el1an",
+    "name": "El1an",
+    "team": "SPARTA Esports",
+    "nationality": "RU",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "electronic",
+    "name": "electroNic",
+    "team": "BC.Game Esports",
+    "nationality": "RU",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "elige",
+    "name": "EliGE",
+    "team": "Team Liquid",
+    "nationality": "US",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 15
+  },
+  {
+    "id": "es3tag",
+    "name": "es3tag",
+    "team": "Free Agent",
+    "nationality": "DK",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "ewjerkz",
+    "name": "ewjerkz",
+    "team": "SAW",
+    "nationality": "PT",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "ex3rcice",
+    "name": "Ex3rcice",
+    "team": "3DMAX",
+    "nationality": "FR",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "exit",
+    "name": "exit",
+    "team": "Fluxo W7M",
+    "nationality": "BR",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "f1ku",
+    "name": "F1KU",
+    "team": "Metizport",
+    "nationality": "PL",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "facecrack",
+    "name": "facecrack",
+    "team": "PsychoFace",
+    "nationality": "RU",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "fallen",
+    "name": "FalleN",
+    "team": "FURIA",
+    "nationality": "BR",
+    "age": 35,
+    "role": "IGL",
+    "majorAppearances": 15
+  },
+  {
+    "id": "fame",
+    "name": "fame",
+    "team": "1w Team",
+    "nationality": "RU",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "fang",
+    "name": "FaNg",
+    "team": "Without a Roof",
+    "nationality": "CA",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "faven",
+    "name": "faveN",
+    "team": "BIG",
+    "nationality": "DE",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "felps",
+    "name": "felps",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "fer",
+    "name": "fer",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 34,
+    "role": "Rifler",
+    "majorAppearances": 10
+  },
+  {
+    "id": "fl1t",
+    "name": "FL1T",
+    "team": "PARIVISION",
+    "nationality": "RU",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "fl4mus",
+    "name": "FL4MUS",
+    "team": "GamerLegion",
+    "nationality": "RU",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "flamez",
+    "name": "flameZ",
+    "team": "Team Vitality",
+    "nationality": "IL",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "flamie",
+    "name": "flamie",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "floppy",
+    "name": "floppy",
+    "team": "Free Agent",
+    "nationality": "US",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "forester",
+    "name": "Forester",
+    "team": "Butterfly (Russian team)",
+    "nationality": "RU",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "frozen",
+    "name": "frozen",
+    "team": "FaZe Clan",
+    "nationality": "SK",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "gla1ve",
+    "name": "gla1ve",
+    "team": "100 Thieves",
+    "nationality": "DK",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 14
+  },
+  {
+    "id": "gratisfaction",
+    "name": "Gratisfaction",
+    "team": "Free Agent",
+    "nationality": "NZ",
+    "age": 30,
+    "role": "AWPer",
+    "majorAppearances": 2
+  },
+  {
+    "id": "graviti",
+    "name": "Graviti",
+    "team": "3DMAX",
+    "nationality": "FR",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "grim",
+    "name": "Grim",
+    "team": "NRG",
+    "nationality": "US",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "guardian",
+    "name": "GuardiaN",
+    "team": "Free Agent",
+    "nationality": "SK",
+    "age": 35,
+    "role": "Rifler",
+    "majorAppearances": 12
+  },
+  {
+    "id": "hades",
+    "name": "hades",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 26,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "hadji",
+    "name": "hAdji",
+    "team": "Illwill",
+    "nationality": "FR",
+    "age": 30,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "hallzerk",
+    "name": "hallzerk",
+    "team": "NRG",
+    "nationality": "NO",
+    "age": 26,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "hampus",
+    "name": "hampus",
+    "team": "Johnny Speeds",
+    "nationality": "SE",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "hardzao",
+    "name": "hardzao",
+    "team": "Fake do Biru",
+    "nationality": "BR",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "headtr1ck",
+    "name": "headtr1ck",
+    "team": "IC Esports",
+    "nationality": "UA",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "heavygod",
+    "name": "HeavyGod",
+    "team": "G2 Esports",
+    "nationality": "IL",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "hen1",
+    "name": "HEN1",
+    "team": "Gaimin Gladiators",
+    "nationality": "BR",
+    "age": 31,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "hobbit",
+    "name": "HObbit",
+    "team": "Free Agent",
+    "nationality": "KZ",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "hooxi",
+    "name": "HooXi",
+    "team": "Astralis",
+    "nationality": "DK",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "huasopeek",
+    "name": "HUASOPEEK",
+    "team": "9z Team",
+    "nationality": "CL",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "hunter",
+    "name": "huNter-",
+    "team": "G2 Esports",
+    "nationality": "BA",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 8
+  },
+  {
+    "id": "im",
+    "name": "iM",
+    "team": "Natus Vincere",
+    "nationality": "RO",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "innocent",
+    "name": "innocent",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "ins",
+    "name": "INS",
+    "team": "FlyQuest",
+    "nationality": "AU",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "insani",
+    "name": "insani",
+    "team": "MIBR",
+    "nationality": "BR",
+    "age": 22,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "interz",
+    "name": "interz",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 26,
+    "role": "Support",
+    "majorAppearances": 3
+  },
+  {
+    "id": "isak",
+    "name": "isak",
+    "team": "Free Agent",
+    "nationality": "SE",
+    "age": 24,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "issaa",
+    "name": "ISSAA",
+    "team": "Free Agent",
+    "nationality": "JO",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "jabbi",
+    "name": "jabbi",
+    "team": "Astralis",
+    "nationality": "DK",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "jackz",
+    "name": "JACKZ",
+    "team": "Free Agent",
+    "nationality": "FR",
+    "age": 34,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "jame",
+    "name": "Jame",
+    "team": "PARIVISION",
+    "nationality": "RU",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 10
+  },
+  {
+    "id": "jamyoung",
+    "name": "JamYoung",
+    "team": "TYLOO",
+    "nationality": "CN",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "jdc",
+    "name": "JDC",
+    "team": "BIG",
+    "nationality": "DE",
+    "age": 26,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "jee",
+    "name": "Jee",
+    "team": "TYLOO",
+    "nationality": "CN",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "jerry",
+    "name": "Jerry",
+    "team": "PARIVISION",
+    "nationality": "RU",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "jimpphat",
+    "name": "Jimpphat",
+    "team": "Aurora Gaming",
+    "nationality": "FI",
+    "age": 19,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "jkaem",
+    "name": "jkaem",
+    "team": "Free Agent",
+    "nationality": "NO",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "jks",
+    "name": "jks",
+    "team": "FlyQuest",
+    "nationality": "AU",
+    "age": 30,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "jl",
+    "name": "jL",
+    "team": "Free Agent",
+    "nationality": "LT",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "jonji",
+    "name": "Jonji",
+    "team": "Elusive (American team)",
+    "nationality": "CA",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "jottaaa",
+    "name": "jottAAA",
+    "team": "Eternal Fire",
+    "nationality": "TR",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "jt",
+    "name": "JT",
+    "team": "Team Liquid",
+    "nationality": "ZA",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "junior",
+    "name": "junior",
+    "team": "Team Voca",
+    "nationality": "US",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "jw",
+    "name": "JW",
+    "team": "EYEBALLERS",
+    "nationality": "SE",
+    "age": 31,
+    "role": "AWPer",
+    "majorAppearances": 8
+  },
+  {
+    "id": "k1to",
+    "name": "k1to",
+    "team": "Nordic Partners Gaming",
+    "nationality": "DE",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "kair0n",
+    "name": "KaiR0N-",
+    "team": "Nemiga Gaming",
+    "nationality": "RU",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "karrigan",
+    "name": "karrigan",
+    "team": "Team Falcons",
+    "nationality": "DK",
+    "age": 36,
+    "role": "IGL",
+    "majorAppearances": 21
+  },
+  {
+    "id": "kat",
+    "name": "Kat",
+    "team": "Clutchain Female",
+    "nationality": "SK",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "kauez",
+    "name": "kauez",
+    "team": "RED Canids",
+    "nationality": "BR",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "kaze",
+    "name": "kaze",
+    "team": "Rare Atom",
+    "nationality": "MY",
+    "age": 32,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "kensi",
+    "name": "KENSi",
+    "team": "Lavked",
+    "nationality": "RU",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "keoz",
+    "name": "Keoz",
+    "team": "GenOne",
+    "nationality": "BE",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "khan",
+    "name": "khaN",
+    "team": "Nemiga Gaming",
+    "nationality": "KZ",
+    "age": 22,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "kjaerbye",
+    "name": "Kjaerbye",
+    "team": "JiJieHao",
+    "nationality": "DK",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 5
+  },
+  {
+    "id": "kngv",
+    "name": "kNgV-",
+    "team": "O Plano",
+    "nationality": "BR",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "krabeni",
+    "name": "Krabeni",
+    "team": "FUT Esports",
+    "nationality": "XK",
+    "age": 21,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "krad",
+    "name": "Krad",
+    "team": "DEPO",
+    "nationality": "RU",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "krasnal",
+    "name": "kRaSnaL",
+    "team": "ENCE",
+    "nationality": "PL",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "kreaz",
+    "name": "kreaz",
+    "team": "INFINITE",
+    "nationality": "SE",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 0
+  },
+  {
+    "id": "krimbo",
+    "name": "Krimbo",
+    "team": "BIG",
+    "nationality": "DE",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "krimz",
+    "name": "KRIMZ",
+    "team": "EYEBALLERS",
+    "nationality": "SE",
+    "age": 32,
+    "role": "Support",
+    "majorAppearances": 10
+  },
+  {
+    "id": "krystal",
+    "name": "kRYSTAL",
+    "team": "Huskies eSport",
+    "nationality": "DE",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 9
+  },
+  {
+    "id": "kscerato",
+    "name": "KSCERATO",
+    "team": "FURIA",
+    "nationality": "BR",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 11
+  },
+  {
+    "id": "kyojin",
+    "name": "Kyojin",
+    "team": "Clutchain",
+    "nationality": "FR",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "kyousuke",
+    "name": "kyousuke",
+    "team": "Team Falcons",
+    "nationality": "RU",
+    "age": 18,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "kyxsan",
+    "name": "kyxsan",
+    "team": "Aurora Gaming",
+    "nationality": "MK",
+    "age": 26,
+    "role": "IGL",
+    "majorAppearances": 5
+  },
+  {
+    "id": "lack1",
+    "name": "Lack1",
+    "team": "FORZE Reload",
+    "nationality": "KZ",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "latto",
+    "name": "latto",
+    "team": "Legacy",
+    "nationality": "BR",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "launx",
+    "name": "lauNX",
+    "team": "FUT Esports",
+    "nationality": "RO",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "lekr0",
+    "name": "Lekr0",
+    "team": "Johnny Speeds",
+    "nationality": "SE",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 5
+  },
+  {
+    "id": "liazz",
+    "name": "Liazz",
+    "team": "THUNDERdOWNUNDER",
+    "nationality": "AU",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "lnz",
+    "name": "LNZ",
+    "team": "MIBR",
+    "nationality": "SE",
+    "age": 23,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "lucas1",
+    "name": "LUCAS1",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "luchov",
+    "name": "luchov",
+    "team": "9z Team",
+    "nationality": "AR",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "lucky",
+    "name": "Lucky",
+    "team": "3DMAX",
+    "nationality": "FR",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "lux",
+    "name": "lux",
+    "team": "Luminosity Gaming",
+    "nationality": "BR",
+    "age": 24,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "m0nesy",
+    "name": "m0NESY",
+    "team": "Team Falcons",
+    "nationality": "RU",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 7
+  },
+  {
+    "id": "maden",
+    "name": "maden",
+    "team": "Free Agent",
+    "nationality": "ME",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "magisk",
+    "name": "Magisk",
+    "team": "BC.Game Esports",
+    "nationality": "DK",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 11
+  },
+  {
+    "id": "magixx",
+    "name": "magixx",
+    "team": "Team Spirit",
+    "nationality": "RU",
+    "age": 23,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "magnojez",
+    "name": "Magnojez",
+    "team": "BetBoom Team",
+    "nationality": "RU",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "maj3r",
+    "name": "MAJ3R",
+    "team": "Aurora Gaming",
+    "nationality": "TR",
+    "age": 35,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "maka",
+    "name": "Maka",
+    "team": "3DMAX",
+    "nationality": "FR",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "makazze",
+    "name": "makazze",
+    "team": "Natus Vincere",
+    "nationality": "XK",
+    "age": 19,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "malbsmd",
+    "name": "malbsMd",
+    "team": "Team Liquid",
+    "nationality": "GT",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "mantuu",
+    "name": "mantuu",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 29,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "marke",
+    "name": "MarKE",
+    "team": "Free Agent",
+    "nationality": "MX",
+    "age": 28,
+    "role": "Support",
+    "majorAppearances": 0
+  },
+  {
+    "id": "martinez",
+    "name": "Martinez",
+    "team": "HEROIC",
+    "nationality": "ES",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "matys",
+    "name": "matys",
+    "team": "G2 Esports",
+    "nationality": "SK",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "max",
+    "name": "max",
+    "team": "9z Team",
+    "nationality": "UY",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "team": "TYLOO",
+    "nationality": "CN",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "meyern",
+    "name": "meyern",
+    "team": "9z Team",
+    "nationality": "AR",
+    "age": 23,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "mezii",
+    "name": "mezii",
+    "team": "Team Vitality",
+    "nationality": "GB",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "michu",
+    "name": "MICHU",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "mir",
+    "name": "mir",
+    "team": "Virtus.pro",
+    "nationality": "RU",
+    "age": 30,
+    "role": "IGL",
+    "majorAppearances": 5
+  },
+  {
+    "id": "misutaaa",
+    "name": "misutaaa",
+    "team": "3DMAX",
+    "nationality": "FR",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "molodoy",
+    "name": "molodoy",
+    "team": "FURIA",
+    "nationality": "KZ",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "mopoz",
+    "name": "mopoz",
+    "team": "Iberian Soul",
+    "nationality": "ES",
+    "age": 30,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "morelz",
+    "name": "morelz",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "moseyuh",
+    "name": "Moseyuh",
+    "team": "TYLOO",
+    "nationality": "CN",
+    "age": 21,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "mutiris",
+    "name": "MUTiRiS",
+    "team": "SAW",
+    "nationality": "PT",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "mzinho",
+    "name": "mzinho",
+    "team": "BC.Game Esports",
+    "nationality": "MN",
+    "age": 19,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "n0rb3r7",
+    "name": "n0rb3r7",
+    "team": "HOTU",
+    "nationality": "RU",
+    "age": 25,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "n1ssim",
+    "name": "n1ssim",
+    "team": "Legacy",
+    "nationality": "BR",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "naf",
+    "name": "NAF",
+    "team": "Team Liquid",
+    "nationality": "CA",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 13
+  },
+  {
+    "id": "nafany",
+    "name": "nafany",
+    "team": "1w Team",
+    "nationality": "RU",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "nawwk",
+    "name": "nawwk",
+    "team": "Johnny Speeds",
+    "nationality": "SE",
+    "age": 28,
+    "role": "AWPer",
+    "majorAppearances": 2
+  },
+  {
+    "id": "nbk",
+    "name": "NBK-",
+    "team": "Free Agent",
+    "nationality": "FR",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "nealan",
+    "name": "neaLaN",
+    "team": "NOVAQ",
+    "nationality": "KZ",
+    "age": 26,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "nekiz",
+    "name": "NEKIZ",
+    "team": "ODDIK",
+    "nationality": "BR",
+    "age": 30,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "nertz",
+    "name": "NertZ",
+    "team": "G2 Esports",
+    "nationality": "IL",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 6
+  },
+  {
+    "id": "nexa",
+    "name": "nexa",
+    "team": "Free Agent",
+    "nationality": "RS",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "nickelback",
+    "name": "NickelBack",
+    "team": "SPARTA Esports",
+    "nationality": "RU",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "nicoodoz",
+    "name": "nicoodoz",
+    "team": "Phantom Esports",
+    "nationality": "DK",
+    "age": 26,
+    "role": "AWPer",
+    "majorAppearances": 6
+  },
+  {
+    "id": "niko2",
+    "name": "niko",
+    "team": "Millennium Esports",
+    "nationality": "DK",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "niko",
+    "name": "NiKo",
+    "team": "Team Falcons",
+    "nationality": "BA",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 15
+  },
+  {
+    "id": "nitr0",
+    "name": "nitr0",
+    "team": "NRG",
+    "nationality": "US",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 11
+  },
+  {
+    "id": "norwi",
+    "name": "Norwi",
+    "team": "BAKS Esports",
+    "nationality": "RU",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "nota",
+    "name": "nota",
+    "team": "CYBERSHOKE Esports",
+    "nationality": "RU",
+    "age": 19,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "npl",
+    "name": "npl",
+    "team": "B8",
+    "nationality": "UA",
+    "age": 21,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "nqz",
+    "name": "nqz",
+    "team": "MIBR",
+    "nationality": "BR",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "olofmeister",
+    "name": "olofmeister",
+    "team": "FaZe Clan",
+    "nationality": "SE",
+    "age": 34,
+    "role": "Support",
+    "majorAppearances": 8
+  },
+  {
+    "id": "osee",
+    "name": "oSee",
+    "team": "NRG",
+    "nationality": "US",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "patsi",
+    "name": "Patsi",
+    "team": "Sangal Esports",
+    "nationality": "RU",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "paz",
+    "name": "paz",
+    "team": "Free Agent",
+    "nationality": "TR",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "perfecto",
+    "name": "Perfecto",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 26,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "phr",
+    "name": "phr",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 0
+  },
+  {
+    "id": "phzy",
+    "name": "phzy",
+    "team": "Astralis",
+    "nationality": "SE",
+    "age": 23,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "pkl",
+    "name": "PKL",
+    "team": "Galorys",
+    "nationality": "BR",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 1
+  },
+  {
+    "id": "plopski",
+    "name": "Plopski",
+    "team": "Metizport",
+    "nationality": "SE",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "poizon",
+    "name": "poizon",
+    "team": "Free Agent",
+    "nationality": "BG",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "pr",
+    "name": "PR",
+    "team": "MOUZ",
+    "nationality": "CZ",
+    "age": 18,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "prosus",
+    "name": "prosus",
+    "team": "BIG Academy",
+    "nationality": "DE",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "ptr",
+    "name": "ptr",
+    "team": "Playing for fun",
+    "nationality": "US",
+    "age": 36,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "pwnalone",
+    "name": "PwnAlone",
+    "team": "Free Agent",
+    "nationality": "US",
+    "age": 35,
+    "role": "AWPer",
+    "majorAppearances": 0
+  },
+  {
+    "id": "qikert",
+    "name": "Qikert",
+    "team": "Color",
+    "nationality": "KZ",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "r3salt",
+    "name": "r3salt",
+    "team": "Team Nemesis",
+    "nationality": "RU",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "rain",
+    "name": "rain",
+    "team": "100 Thieves",
+    "nationality": "NO",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 14
+  },
+  {
+    "id": "rainwaker",
+    "name": "Rainwaker",
+    "team": "Luminosity Gaming",
+    "nationality": "BG",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "rallen",
+    "name": "rallen",
+    "team": "Free Agent",
+    "nationality": "PL",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "redstar",
+    "name": "REDSTAR",
+    "team": "Acend",
+    "nationality": "BG",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "rez",
+    "name": "REZ",
+    "team": "GamerLegion",
+    "nationality": "SE",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 9
+  },
+  {
+    "id": "rigon",
+    "name": "rigoN",
+    "team": "Free Agent",
+    "nationality": "CH",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "robiin",
+    "name": "robiin",
+    "team": "Free Agent",
+    "nationality": "SE",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "ropz",
+    "name": "ropz",
+    "team": "Team Vitality",
+    "nationality": "EE",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 13
+  },
+  {
+    "id": "s1mple",
+    "name": "s1mple",
+    "team": "BC.Game Esports",
+    "nationality": "UA",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 11
+  },
+  {
+    "id": "s1n",
+    "name": "s1n",
+    "team": "M80",
+    "nationality": "DE",
+    "age": 24,
+    "role": "IGL",
+    "majorAppearances": 3
+  },
+  {
+    "id": "s1ren",
+    "name": "s1ren",
+    "team": "BetBoom Team",
+    "nationality": "RU",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "saadzin",
+    "name": "saadzin",
+    "team": "Imperial Esports",
+    "nationality": "BR",
+    "age": 22,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "saffee",
+    "name": "saffee",
+    "team": "PaiN Gaming",
+    "nationality": "BR",
+    "age": 31,
+    "role": "AWPer",
+    "majorAppearances": 7
+  },
+  {
+    "id": "scream",
+    "name": "ScreaM",
+    "team": "Clutchain",
+    "nationality": "BE",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 11
+  },
+  {
+    "id": "sdy",
+    "name": "sdy",
+    "team": "Free Agent",
+    "nationality": "UA",
+    "age": 29,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "sellter",
+    "name": "SELLTER",
+    "team": "Team Nemesis",
+    "nationality": "RU",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "senzu",
+    "name": "Senzu",
+    "team": "BC.Game Esports",
+    "nationality": "MN",
+    "age": 20,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "sh1ro",
+    "name": "sh1ro",
+    "team": "Team Spirit",
+    "nationality": "RU",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 8
+  },
+  {
+    "id": "shalfey",
+    "name": "shalfey",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 24,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "shipz",
+    "name": "SHiPZ",
+    "team": "Free Agent",
+    "nationality": "BG",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "shock",
+    "name": "SHOCK",
+    "team": "SINNERS Esports",
+    "nationality": "CZ",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "shox",
+    "name": "shox",
+    "team": "Free Agent",
+    "nationality": "FR",
+    "age": 34,
+    "role": "Support",
+    "majorAppearances": 16
+  },
+  {
+    "id": "siuhy",
+    "name": "siuhy",
+    "team": "Team Liquid",
+    "nationality": "PL",
+    "age": 23,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "sixer",
+    "name": "SIXER",
+    "team": "Free Agent",
+    "nationality": "FR",
+    "age": 35,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "sjuush",
+    "name": "sjuush",
+    "team": "Ninjas in Pyjamas",
+    "nationality": "DK",
+    "age": 27,
+    "role": "Support",
+    "majorAppearances": 7
+  },
+  {
+    "id": "skadoodle",
+    "name": "Skadoodle",
+    "team": "Free Agent",
+    "nationality": "US",
+    "age": 33,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "skullz",
+    "name": "skullz",
+    "team": "Imperial Esports",
+    "nationality": "BR",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "slaxz",
+    "name": "slaxz-",
+    "team": "M80",
+    "nationality": "DE",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "smithzz",
+    "name": "SmithZz",
+    "team": "Free Agent",
+    "nationality": "FR",
+    "age": 37,
+    "role": "Support",
+    "majorAppearances": 11
+  },
+  {
+    "id": "smooya",
+    "name": "smooya",
+    "team": "Free Agent",
+    "nationality": "GB",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "snappi",
+    "name": "Snappi",
+    "team": "Ninjas in Pyjamas",
+    "nationality": "DK",
+    "age": 36,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "snax",
+    "name": "Snax",
+    "team": "GamerLegion",
+    "nationality": "PL",
+    "age": 33,
+    "role": "IGL",
+    "majorAppearances": 11
+  },
+  {
+    "id": "snow",
+    "name": "snow",
+    "team": "PaiN Gaming",
+    "nationality": "BR",
+    "age": 19,
+    "role": "Support",
+    "majorAppearances": 4
+  },
+  {
+    "id": "somebody",
+    "name": "somebody",
+    "team": "Free Agent",
+    "nationality": "CN",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 5
+  },
+  {
+    "id": "sonic",
+    "name": "Sonic",
+    "team": "NRG",
+    "nationality": "ZA",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "spinx",
+    "name": "Spinx",
+    "team": "MOUZ",
+    "nationality": "IL",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 9
+  },
+  {
+    "id": "staehr",
+    "name": "Staehr",
+    "team": "Astralis",
+    "nationality": "DK",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "stanislaw",
+    "name": "stanislaw",
+    "team": "Metizport",
+    "nationality": "CA",
+    "age": 32,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "stavn",
+    "name": "stavn",
+    "team": "Ninjas in Pyjamas",
+    "nationality": "DK",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "stewie2k",
+    "name": "Stewie2K",
+    "team": "Without a Roof",
+    "nationality": "US",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "story",
+    "name": "story",
+    "team": "SAW",
+    "nationality": "PT",
+    "age": 24,
+    "role": "AWPer",
+    "majorAppearances": 2
+  },
+  {
+    "id": "summer",
+    "name": "Summer",
+    "team": "Rare Atom",
+    "nationality": "CN",
+    "age": 29,
+    "role": "IGL",
+    "majorAppearances": 6
+  },
+  {
+    "id": "sunpayus",
+    "name": "SunPayus",
+    "team": "G2 Esports",
+    "nationality": "ES",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 6
+  },
+  {
+    "id": "surreal",
+    "name": "Surreal",
+    "team": "Endpoint",
+    "nationality": "GB",
+    "age": 30,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "swisher",
+    "name": "Swisher",
+    "team": "M80",
+    "nationality": "US",
+    "age": 27,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "syrson",
+    "name": "syrsoN",
+    "team": "Free Agent",
+    "nationality": "DE",
+    "age": 30,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "tabsen",
+    "name": "tabseN",
+    "team": "BIG",
+    "nationality": "DE",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 15
+  },
+  {
+    "id": "taco",
+    "name": "TACO",
+    "team": "Free Agent",
+    "nationality": "BR",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 9
+  },
+  {
+    "id": "techno4k",
+    "name": "Techno4K",
+    "team": "The MongolZ",
+    "nationality": "MN",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "teses",
+    "name": "TeSeS",
+    "team": "Team Falcons",
+    "nationality": "DK",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 9
+  },
+  {
+    "id": "tmb",
+    "name": "TMB",
+    "team": "Phantom Esports",
+    "nationality": "DK",
+    "age": 24,
+    "role": "IGL",
+    "majorAppearances": 0
+  },
+  {
+    "id": "tn1r",
+    "name": "tN1R",
+    "team": "Team Spirit",
+    "nationality": "BY",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "tory",
+    "name": "tory",
+    "team": "Clutchain Female",
+    "nationality": "RU",
+    "age": 28,
+    "role": "IGL",
+    "majorAppearances": 0
+  },
+  {
+    "id": "torzsi",
+    "name": "torzsi",
+    "team": "MOUZ",
+    "nationality": "HU",
+    "age": 24,
+    "role": "AWPer",
+    "majorAppearances": 7
+  },
+  {
+    "id": "travis",
+    "name": "TRAVIS",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 1
+  },
+  {
+    "id": "try",
+    "name": "try",
+    "team": "Legacy",
+    "nationality": "AR",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "twenty3",
+    "name": "twenty3",
+    "team": "Clutchain Female",
+    "nationality": "RU",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "twist",
+    "name": "twist",
+    "team": "Alliance",
+    "nationality": "SE",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "twistzz",
+    "name": "Twistzz",
+    "team": "FaZe Clan",
+    "nationality": "CA",
+    "age": 26,
+    "role": "IGL",
+    "majorAppearances": 11
+  },
+  {
+    "id": "ultimate",
+    "name": "ultimate",
+    "team": "Betclic Apogee Esports",
+    "nationality": "PL",
+    "age": 22,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "valde",
+    "name": "valde",
+    "team": "Free Agent",
+    "nationality": "DK",
+    "age": 31,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "vilga",
+    "name": "vilga",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 35,
+    "role": "IGL",
+    "majorAppearances": 0
+  },
+  {
+    "id": "vini",
+    "name": "VINI",
+    "team": "Imperial Esports",
+    "nationality": "BR",
+    "age": 27,
+    "role": "IGL",
+    "majorAppearances": 9
+  },
+  {
+    "id": "w0nderful",
+    "name": "w0nderful",
+    "team": "Natus Vincere",
+    "nationality": "UA",
+    "age": 21,
+    "role": "AWPer",
+    "majorAppearances": 6
+  },
+  {
+    "id": "westmelon",
+    "name": "westmelon",
+    "team": "Lynn Vision Gaming",
+    "nationality": "CN",
+    "age": 25,
+    "role": "IGL",
+    "majorAppearances": 4
+  },
+  {
+    "id": "wicadia",
+    "name": "Wicadia",
+    "team": "Aurora Gaming",
+    "nationality": "TR",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "worldedit",
+    "name": "WorldEdit",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 34,
+    "role": "AWPer",
+    "majorAppearances": 5
+  },
+  {
+    "id": "woro2k",
+    "name": "Woro2k",
+    "team": "Eternal Fire",
+    "nationality": "UA",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "woxic",
+    "name": "woxic",
+    "team": "Aurora Gaming",
+    "nationality": "TR",
+    "age": 27,
+    "role": "AWPer",
+    "majorAppearances": 8
+  },
+  {
+    "id": "xantares",
+    "name": "XANTARES",
+    "team": "Aurora Gaming",
+    "nationality": "TR",
+    "age": 31,
+    "role": "Rifler",
+    "majorAppearances": 8
+  },
+  {
+    "id": "xertion",
+    "name": "xertioN",
+    "team": "MOUZ",
+    "nationality": "IL",
+    "age": 22,
+    "role": "IGL",
+    "majorAppearances": 7
+  },
+  {
+    "id": "xfl0ud",
+    "name": "xfl0ud",
+    "team": "FUT Esports",
+    "nationality": "TR",
+    "age": 23,
+    "role": "Support",
+    "majorAppearances": 3
+  },
+  {
+    "id": "xielo",
+    "name": "xiELO",
+    "team": "PARIVISION",
+    "nationality": "RU",
+    "age": 20,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "xsepower",
+    "name": "xsepower",
+    "team": "Free Agent",
+    "nationality": "RU",
+    "age": 28,
+    "role": "AWPer",
+    "majorAppearances": 1
+  },
+  {
+    "id": "xseven",
+    "name": "xseveN",
+    "team": "Free Agent",
+    "nationality": "FI",
+    "age": 32,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "yekindar",
+    "name": "YEKINDAR",
+    "team": "FURIA",
+    "nationality": "LV",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 7
+  },
+  {
+    "id": "yuurih",
+    "name": "yuurih",
+    "team": "FURIA",
+    "nationality": "BR",
+    "age": 26,
+    "role": "Rifler",
+    "majorAppearances": 11
+  },
+  {
+    "id": "yxngstxr",
+    "name": "yxngstxr",
+    "team": "HEROIC",
+    "nationality": "SE",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 2
+  },
+  {
+    "id": "z4kr",
+    "name": "z4kr",
+    "team": "Lynn Vision Gaming",
+    "nationality": "CN",
+    "age": 23,
+    "role": "AWPer",
+    "majorAppearances": 3
+  },
+  {
+    "id": "zedko",
+    "name": "ZEDKO",
+    "team": "BRUTE",
+    "nationality": "CZ",
+    "age": 28,
+    "role": "Rifler",
+    "majorAppearances": 0
+  },
+  {
+    "id": "zeus",
+    "name": "Zeus",
+    "team": "Free Agent",
+    "nationality": "UA",
+    "age": 38,
+    "role": "Rifler",
+    "majorAppearances": 13
+  },
+  {
+    "id": "zont1x",
+    "name": "zont1x",
+    "team": "Team Spirit",
+    "nationality": "UA",
+    "age": 21,
+    "role": "Rifler",
+    "majorAppearances": 4
+  },
+  {
+    "id": "zorte",
+    "name": "zorte",
+    "team": "BetBoom Team",
+    "nationality": "RU",
+    "age": 28,
+    "role": "AWPer",
+    "majorAppearances": 4
+  },
+  {
+    "id": "ztr",
+    "name": "ztr",
+    "team": "FOKUS",
+    "nationality": "SE",
+    "age": 23,
+    "role": "IGL",
+    "majorAppearances": 2
+  },
+  {
+    "id": "zweih",
+    "name": "zweih",
+    "team": "PARIVISION",
+    "nationality": "RU",
+    "age": 18,
+    "role": "Rifler",
+    "majorAppearances": 3
+  },
+  {
+    "id": "zywoo",
+    "name": "ZywOo",
+    "team": "Team Vitality",
+    "nationality": "FR",
+    "age": 25,
+    "role": "AWPer",
+    "majorAppearances": 11
+  }
+]

@@ -1,0 +1,2658 @@
+{
+ "event": "PGL/2026/Singapore",
+ "credit": "Stage 1 picks compiled by 原劫色 & 三米七七 (作业一览图, updated 2026-11-23 01:05 Beijing time)",
+ "streamers": [
+  {
+   "id": "me",
+   "name": "我的作业 (Me)",
+   "me": true,
+   "source": "my Pick'em, 2026-11-24",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "Ninjas in Pyjamas",
+      "9z Team",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-dank1ng",
+   "name": "DANK1NG",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "PARIVISION",
+      "M80",
+      "Wildcard",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Lynn Vision Gaming",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-advent",
+   "name": "CS-advent",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "PARIVISION",
+      "Eternal Fire",
+      "HEROIC",
+      "FlyQuest",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-ququ",
+   "name": "QUQU",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "Lynn Vision Gaming",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-3",
+   "name": "马西西",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-shy",
+   "name": "莱昂凯shy",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-captainmo",
+   "name": "captainMo",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs",
+   "name": "比利王CS",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "PARIVISION",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-momo",
+   "name": "MoMo侠",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-8",
+   "name": "喜欢草莓…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "FlyQuest",
+      "Lynn Vision Gaming",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-9",
+   "name": "斋藤飛鸟子",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "M80",
+      "100 Thieves",
+      "HEROIC",
+      "FlyQuest",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs2",
+   "name": "CS2仙鹤",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Lynn Vision Gaming",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-11",
+   "name": "古堡龙姬",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "M80",
+      "Imperial Esports"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-2",
+   "name": "CS老墨",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Eternal Fire",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-free",
+   "name": "小天Free…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "M80",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-14",
+   "name": "幽灵大官人",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "DENDELE CS",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-rw",
+   "name": "CS-RW",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-tatukunn",
+   "name": "Tatukunn",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-17",
+   "name": "-玫瑰予乐-",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "M80",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-m1chael",
+   "name": "-m1chaeL-",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-19",
+   "name": "邪恶的阿旺",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "M80"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-navi-cs",
+   "name": "NAVI-CS…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "FaZe Clan",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "100 Thieves",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-21",
+   "name": "-加油努力…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-22",
+   "name": "解说伟伟",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-banous",
+   "name": "老蕉Banous",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-24",
+   "name": "邪少年、",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-25",
+   "name": "-邪恶之猫-",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "M80",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-ma1",
+   "name": "马龙MA1…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-mtc",
+   "name": "MTC君",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Eternal Fire"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-csgo",
+   "name": "CSGO雷恩",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "FaZe Clan",
+      "9z Team"
+     ],
+     "advance": [
+      "PARIVISION",
+      "Eternal Fire",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "BC.Game Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-chamri-c",
+   "name": "Chamri_C…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Team Liquid",
+      "HEROIC"
+     ],
+     "advance": [
+      "PARIVISION",
+      "FaZe Clan",
+      "100 Thieves",
+      "Eternal Fire",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-2-2",
+   "name": "千纸鹤cs",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "Eternal Fire",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-x",
+   "name": "许多鱼x",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "FlyQuest",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "DENDELE CS"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-l",
+   "name": "吼姆拉_l",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "Team Liquid"
+     ],
+     "advance": [
+      "PARIVISION",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-33",
+   "name": "椰汁糕_冬…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Eternal Fire"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "M80",
+      "Wildcard",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-c",
+   "name": "椰子c",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-35",
+   "name": "雨野澪",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-w",
+   "name": "-小鸢w-",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Team Liquid",
+      "9z Team"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "PARIVISION"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "M80"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-ninjajam",
+   "name": "NinjaJam",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "PARIVISION",
+      "FlyQuest",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-yinx",
+   "name": "银杏YiNx…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-39",
+   "name": "解说吗喽…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-2-2-2",
+   "name": "CS解说老张",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-vitality",
+   "name": "Vitality-…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "FlyQuest",
+      "Wildcard"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "PARIVISION"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-42",
+   "name": "芬了个黎",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-kustyd",
+   "name": "Kustyd",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "BC.Game Esports",
+      "Lynn Vision Gaming"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "PARIVISION"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-snail",
+   "name": "小蜗Snail",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "PARIVISION",
+      "Eternal Fire",
+      "HEROIC",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-45",
+   "name": "折骨成诗…",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-yoke",
+   "name": "勤奋的yoke",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "HEROIC",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-666k",
+   "name": "抽象派666K",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "M80",
+      "FlyQuest",
+      "Ninjas in Pyjamas",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-saucesoy",
+   "name": "SauceSoy",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "HEROIC",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-cs-2-2-2-2",
+   "name": "CS正义老登",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-50",
+   "name": "今竞视界",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "BC.Game Esports"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-k4mi",
+   "name": "k4Mi",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "M80",
+      "Lynn Vision Gaming",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-52",
+   "name": "隐者咸鱼",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Team Liquid",
+      "HEROIC"
+     ],
+     "advance": [
+      "PARIVISION",
+      "FaZe Clan",
+      "100 Thieves",
+      "FlyQuest",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-53",
+   "name": "苏可槑",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-mio",
+   "name": "秋山Mio酱、",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "9z Team",
+      "BC.Game Esports"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "M80",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-b5",
+   "name": "B5对战平台",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "PARIVISION",
+      "Lynn Vision Gaming"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-elysiacs2",
+   "name": "ElysiaCS2",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "PARIVISION",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-57",
+   "name": "三米七七",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "Eternal Fire",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国内-58",
+   "name": "原劫色",
+   "group": "国内",
+   "source": "作业一览图（国内）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Team Liquid",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Eternal Fire",
+      "Wildcard",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Lynn Vision Gaming",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-mrmaxim",
+   "name": "MrMaxim",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-ceh9",
+   "name": "ceh9",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FlyQuest",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-dupreeh",
+   "name": "dupreeh",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "BC.Game Esports",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-trilluxe",
+   "name": "TrilluXe",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-fl0m",
+   "name": "fl0m",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-pimp",
+   "name": "Pimp",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "M80",
+      "FlyQuest",
+      "100 Thieves",
+      "DENDELE CS",
+      "Wildcard",
+      "Imperial Esports"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-overdrive",
+   "name": "OverDrive",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "DENDELE CS",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-snax",
+   "name": "Snax",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "PARIVISION",
+      "HEROIC",
+      "Lynn Vision Gaming",
+      "Wildcard"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-cs-tactics",
+   "name": "CS Tactics",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-banks",
+   "name": "Banks",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "100 Thieves",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-nartout",
+   "name": "NartOut…",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "PARIVISION",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-roottheg",
+   "name": "roottheg…",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-ynk",
+   "name": "YNk",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-chopper",
+   "name": "chopper",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-austincs",
+   "name": "austincs",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-officialh",
+   "name": "Officialh…",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Lynn Vision Gaming",
+      "Imperial Esports"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-styko",
+   "name": "STYKO",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Team Liquid"
+     ],
+     "advance": [
+      "M80",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "DENDELE CS"
+     ],
+     "zeroThree": [
+      "Lynn Vision Gaming",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-hades",
+   "name": "hades",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "PARIVISION",
+      "M80",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-statsmei",
+   "name": "statsmei…",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Lynn Vision Gaming",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-ozzny",
+   "name": "Ozzny",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "BC.Game Esports"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-scrawny",
+   "name": "Scrawny",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "HEROIC",
+      "M80",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-maj3r",
+   "name": "MAJ3R",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "BC.Game Esports"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-voo",
+   "name": "voo",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-mauisnake",
+   "name": "Mauisnake",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "M80",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-poloolpp",
+   "name": "Poloolpp",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "PARIVISION",
+      "Wildcard"
+     ],
+     "zeroThree": [
+      "Lynn Vision Gaming",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-leniniw",
+   "name": "Leniniw",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "BC.Game Esports",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-b8-esports",
+   "name": "B8 Esports",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "Ninjas in Pyjamas",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "PARIVISION",
+      "100 Thieves",
+      "HEROIC",
+      "Eternal Fire",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "DENDELE CS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-c0j0m0",
+   "name": "C0J0M0",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "Eternal Fire",
+      "100 Thieves",
+      "HEROIC",
+      "M80",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-fl4mus",
+   "name": "FL4MUS",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "BC.Game Esports"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-hawka",
+   "name": "Hawka",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-vince",
+   "name": "Vince",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "9z Team"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-clife",
+   "name": "clife",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "M80"
+     ],
+     "zeroThree": [
+      "DENDELE CS",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-dust",
+   "name": "dusT",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "BC.Game Esports",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-elfishguy",
+   "name": "Elfishguy",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "Ninjas in Pyjamas"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "HEROIC",
+      "BC.Game Esports",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-travis",
+   "name": "Travis",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "100 Thieves"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "Eternal Fire",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Wildcard"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-little",
+   "name": "liTTle",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "Team Liquid"
+     ],
+     "advance": [
+      "PARIVISION",
+      "FaZe Clan",
+      "Eternal Fire",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-npl",
+   "name": "npl",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "BC.Game Esports",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "PARIVISION",
+      "Eternal Fire",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-magnojez",
+   "name": "Magnojez",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "FaZe Clan",
+      "M80"
+     ],
+     "advance": [
+      "Team Liquid",
+      "PARIVISION",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "FlyQuest"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-kane",
+   "name": "kane",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "100 Thieves",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "M80"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Imperial Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-tedd",
+   "name": "tedd",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "M80"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "BC.Game Esports",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "Lynn Vision Gaming"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-markeloff",
+   "name": "markeloff",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "9z Team",
+      "HEROIC"
+     ],
+     "advance": [
+      "Team Liquid",
+      "FaZe Clan",
+      "100 Thieves",
+      "PARIVISION",
+      "Ninjas in Pyjamas",
+      "Eternal Fire"
+     ],
+     "zeroThree": [
+      "M80",
+      "BC.Game Esports"
+     ]
+    }
+   }
+  },
+  {
+   "id": "国外-s1zzi",
+   "name": "s1zzi",
+   "group": "国外",
+   "source": "作业一览图（国外）by 原劫色 & 三米七七, 2026-11-23",
+   "picks": {
+    "s1": {
+     "threeZero": [
+      "PARIVISION",
+      "FaZe Clan"
+     ],
+     "advance": [
+      "Team Liquid",
+      "DENDELE CS",
+      "100 Thieves",
+      "HEROIC",
+      "Ninjas in Pyjamas",
+      "9z Team"
+     ],
+     "zeroThree": [
+      "Chinggis Warriors",
+      "FlyQuest"
+     ]
+    }
+   }
+  }
+ ]
+}

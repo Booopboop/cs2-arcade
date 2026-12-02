@@ -1,12 +1,19 @@
 {
-  "name": "cs2-strikle-tmp",
+  "name": "cs2-strikle",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "refresh:liquipedia": "node --env-file-if-exists=.env.local scripts/refresh-liquipedia.mjs",
+    "refresh:liquipedia:majors": "node --env-file-if-exists=.env.local scripts/refresh-liquipedia-majors.mjs",
+    "add:liquipedia": "node --env-file-if-exists=.env.local scripts/add-liquipedia-players.mjs",
+    "major:fetch": "node --env-file-if-exists=.env.local scripts/major-fetch.mjs",
+    "major:live": "node scripts/major-live.mjs",
+    "major:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/major-build.mts",
+    "major:backtest": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/major-backtest.mts"
   },
   "dependencies": {
     "next": "16.3.1",

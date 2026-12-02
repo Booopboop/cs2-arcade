@@ -1,0 +1,5615 @@
+{
+ "event": "Intel_Extreme_Masters/2026/Cologne",
+ "fetchedAt": "2026-11-23T13:56:18.238Z",
+ "stages": {
+  "Intel_Extreme_Masters/2026/Cologne/Stage_1": [
+   {
+    "seed": 1,
+    "name": "GamerLegion",
+    "template": "gamerlegion 2026"
+   },
+   {
+    "seed": 2,
+    "name": "B8",
+    "template": "b8"
+   },
+   {
+    "seed": 3,
+    "name": "BetBoom Team",
+    "template": "betboom team 2024"
+   },
+   {
+    "seed": 4,
+    "name": "M80",
+    "template": "m80 orig"
+   },
+   {
+    "seed": 5,
+    "name": "DENDELE CS",
+    "template": "sharks esports 2026"
+   },
+   {
+    "seed": 6,
+    "name": "Team Liquid",
+    "template": "team liquid 2024"
+   },
+   {
+    "seed": 7,
+    "name": "Off Chops",
+    "template": "thunderdownunder 2026"
+   },
+   {
+    "seed": 8,
+    "name": "FlyQuest",
+    "template": "flyquest 2021"
+   },
+   {
+    "seed": 9,
+    "name": "HEROIC",
+    "template": "heroic sep 2024"
+   },
+   {
+    "seed": 10,
+    "name": "BIG",
+    "template": "big 2020"
+   },
+   {
+    "seed": 11,
+    "name": "MIBR",
+    "template": "mibr"
+   },
+   {
+    "seed": 12,
+    "name": "SINNERS Esports",
+    "template": "sinners esports"
+   },
+   {
+    "seed": 13,
+    "name": "NRG",
+    "template": "nrg 2024"
+   },
+   {
+    "seed": 14,
+    "name": "TYLOO",
+    "template": "tyloo 2016"
+   },
+   {
+    "seed": 15,
+    "name": "Gaimin Gladiators",
+    "template": "gaimin gladiators mar 2022"
+   },
+   {
+    "seed": 16,
+    "name": "Lynn Vision Gaming",
+    "template": "lynn vision gaming 2024"
+   }
+  ],
+  "Intel_Extreme_Masters/2026/Cologne/Stage_2": [
+   {
+    "seed": 1,
+    "name": "FUT Esports",
+    "template": "fut esports"
+   },
+   {
+    "seed": 2,
+    "name": "Team Spirit",
+    "template": "team spirit 2022"
+   },
+   {
+    "seed": 3,
+    "name": "Astralis",
+    "template": "astralis 2020"
+   },
+   {
+    "seed": 4,
+    "name": "G2 Esports",
+    "template": "g2 esports 2019"
+   },
+   {
+    "seed": 5,
+    "name": "Monte",
+    "template": "monte 2022"
+   },
+   {
+    "seed": 6,
+    "name": "9z Team",
+    "template": "9z team 2024"
+   },
+   {
+    "seed": 7,
+    "name": "MIBR",
+    "template": "mibr"
+   },
+   {
+    "seed": 8,
+    "name": "TYLOO",
+    "template": "tyloo 2016"
+   },
+   {
+    "seed": 9,
+    "name": "Legacy",
+    "template": "legacy 2023"
+   },
+   {
+    "seed": 10,
+    "name": "PaiN Gaming",
+    "template": "pain gaming 2023"
+   },
+   {
+    "seed": 11,
+    "name": "B8",
+    "template": "b8"
+   },
+   {
+    "seed": 12,
+    "name": "BetBoom Team",
+    "template": "betboom team 2024"
+   },
+   {
+    "seed": 13,
+    "name": "GamerLegion",
+    "template": "gamerlegion 2026"
+   },
+   {
+    "seed": 14,
+    "name": "M80",
+    "template": "m80 orig"
+   },
+   {
+    "seed": 15,
+    "name": "BIG",
+    "template": "big 2020"
+   },
+   {
+    "seed": 16,
+    "name": "FlyQuest",
+    "template": "flyquest 2021"
+   }
+  ],
+  "Intel_Extreme_Masters/2026/Cologne/Stage_3": [
+   {
+    "seed": 1,
+    "name": "Team Vitality",
+    "template": "team vitality 2023"
+   },
+   {
+    "seed": 2,
+    "name": "Team Falcons",
+    "template": "team falcons 2022"
+   },
+   {
+    "seed": 3,
+    "name": "Aurora Gaming",
+    "template": "aurora gaming 2025"
+   },
+   {
+    "seed": 4,
+    "name": "FURIA",
+    "template": "furia 2025"
+   },
+   {
+    "seed": 5,
+    "name": "MOUZ",
+    "template": "mouz 2021"
+   },
+   {
+    "seed": 6,
+    "name": "Team Spirit",
+    "template": "team spirit 2022"
+   },
+   {
+    "seed": 7,
+    "name": "BetBoom Team",
+    "template": "betboom team 2024"
+   },
+   {
+    "seed": 8,
+    "name": "9z Team",
+    "template": "9z team 2024"
+   },
+   {
+    "seed": 9,
+    "name": "Natus Vincere",
+    "template": "natus vincere 2021"
+   },
+   {
+    "seed": 10,
+    "name": "The MongolZ",
+    "template": "the mongolz 2024 03"
+   },
+   {
+    "seed": 11,
+    "name": "PARIVISION",
+    "template": "parivision orig"
+   },
+   {
+    "seed": 12,
+    "name": "FUT Esports",
+    "template": "fut esports"
+   },
+   {
+    "seed": 13,
+    "name": "G2 Esports",
+    "template": "g2 esports 2019"
+   },
+   {
+    "seed": 14,
+    "name": "Monte",
+    "template": "monte 2022"
+   },
+   {
+    "seed": 15,
+    "name": "B8",
+    "template": "b8"
+   },
+   {
+    "seed": 16,
+    "name": "Legacy",
+    "template": "legacy 2023"
+   }
+  ]
+ },
+ "participants": [
+  {
+   "name": "9z Team",
+   "template": "9z team 2024",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "9z team 2024",
+    "9z team orig",
+    "9z team 2023",
+    "9z team 2026"
+   ]
+  },
+  {
+   "name": "Astralis",
+   "template": "astralis 2020",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "astralis 2020",
+    "astralis orig"
+   ]
+  },
+  {
+   "name": "Aurora Gaming",
+   "template": "aurora gaming 2025",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "aurora gaming 2025",
+    "aurora gaming orig",
+    "aurora gaming 2023"
+   ]
+  },
+  {
+   "name": "B8",
+   "template": "b8",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "b8"
+   ]
+  },
+  {
+   "name": "BetBoom Team",
+   "template": "betboom team 2024",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "betboom team 2024",
+    "bb team 2026",
+    "betboom team orig"
+   ]
+  },
+  {
+   "name": "BIG",
+   "template": "big 2020",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "big 2020",
+    "big orig"
+   ]
+  },
+  {
+   "name": "FlyQuest",
+   "template": "flyquest 2021",
+   "qualifier": "VRS Asia (Apr. 2026)",
+   "aliases": [
+    "flyquest 2021",
+    "flyquest orig"
+   ]
+  },
+  {
+   "name": "FURIA",
+   "template": "furia 2025",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "furia 2025",
+    "furia esports orig",
+    "furia esports 2018"
+   ]
+  },
+  {
+   "name": "FUT Esports",
+   "template": "fut esports",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "fut esports"
+   ]
+  },
+  {
+   "name": "G2 Esports",
+   "template": "g2 esports 2019",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "g2 esports 2019",
+    "gamers2",
+    "g2 esports 2015",
+    "g2 esports 2018"
+   ]
+  },
+  {
+   "name": "Gaimin Gladiators",
+   "template": "gaimin gladiators mar 2022",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "gaimin gladiators mar 2022",
+    "gaimin gladiators 2022",
+    "ocg esports club 2021",
+    "oceanus gaming 2020",
+    "oceanus gaming orig"
+   ]
+  },
+  {
+   "name": "GamerLegion",
+   "template": "gamerlegion 2026",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "gamerlegion 2026",
+    "team gamerlegion orig",
+    "gamerlegion 2023"
+   ]
+  },
+  {
+   "name": "HEROIC",
+   "template": "heroic sep 2024",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "heroic sep 2024",
+    "heroic 2024",
+    "heroic 2023",
+    "heroic 2018",
+    "heroic 2016",
+    "heroic 2017",
+    "heroic 2019"
+   ]
+  },
+  {
+   "name": "Legacy",
+   "template": "legacy 2023",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "legacy 2023",
+    "fake natty orig"
+   ]
+  },
+  {
+   "name": "Lynn Vision Gaming",
+   "template": "lynn vision gaming 2024",
+   "qualifier": "VRS Asia (Apr. 2026)",
+   "aliases": [
+    "lynn vision gaming 2024",
+    "lynn vision gaming orig",
+    "lynn vision gaming 2020"
+   ]
+  },
+  {
+   "name": "M80",
+   "template": "m80 orig",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "m80 orig",
+    "m80 2024"
+   ]
+  },
+  {
+   "name": "MIBR",
+   "template": "mibr",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "mibr"
+   ]
+  },
+  {
+   "name": "Monte",
+   "template": "monte 2022",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "monte 2022",
+    "monte orig"
+   ]
+  },
+  {
+   "name": "MOUZ",
+   "template": "mouz 2021",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "mouz 2021",
+    "mousesports 2016",
+    "mousesports orig"
+   ]
+  },
+  {
+   "name": "Natus Vincere",
+   "template": "natus vincere 2021",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "natus vincere 2021",
+    "natus vincere 2020",
+    "natus vincere orig"
+   ]
+  },
+  {
+   "name": "NRG",
+   "template": "nrg 2024",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "nrg 2024",
+    "nrg esports capital e",
+    "nrg esports 2019",
+    "nrg esports capital s",
+    "nrg 2020",
+    "nrg esports 2017"
+   ]
+  },
+  {
+   "name": "PaiN Gaming",
+   "template": "pain gaming 2023",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "pain gaming 2023",
+    "pain gaming orig",
+    "pain gaming 2017"
+   ]
+  },
+  {
+   "name": "PARIVISION",
+   "template": "parivision orig",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "parivision orig",
+    "pvision 2026"
+   ]
+  },
+  {
+   "name": "DENDELE CS",
+   "template": "sharks esports 2026",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "sharks esports 2026",
+    "sharks esports 2023",
+    "dendele cs 2026",
+    "sharks esports 2024",
+    "sharks esports orig"
+   ]
+  },
+  {
+   "name": "Team Germany",
+   "template": "team germany",
+   "qualifier": "",
+   "aliases": []
+  },
+  {
+   "name": "Team Poland",
+   "template": "team poland",
+   "qualifier": "",
+   "aliases": []
+  },
+  {
+   "name": "SINNERS Esports",
+   "template": "sinners esports",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "sinners esports"
+   ]
+  },
+  {
+   "name": "Team Falcons",
+   "template": "team falcons 2022",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "team falcons 2022",
+    "falcons esports orig",
+    "falcons esports 2022"
+   ]
+  },
+  {
+   "name": "Team Germany",
+   "template": "team germany",
+   "qualifier": "",
+   "aliases": [
+    "team germany"
+   ]
+  },
+  {
+   "name": "Team Liquid",
+   "template": "team liquid 2024",
+   "qualifier": "VRS Americas (Apr. 2026)",
+   "aliases": [
+    "team liquid 2024",
+    "team liquid 2017",
+    "team liquid 2020",
+    "team liquid 2019",
+    "team liquid orig",
+    "team liquid 2023"
+   ]
+  },
+  {
+   "name": "Team Poland",
+   "template": "team poland",
+   "qualifier": "",
+   "aliases": [
+    "team poland"
+   ]
+  },
+  {
+   "name": "Team Spirit",
+   "template": "team spirit 2022",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "team spirit 2022",
+    "team spirit 2021",
+    "team spirit orig",
+    "team spirit 2016"
+   ]
+  },
+  {
+   "name": "Team Vitality",
+   "template": "team vitality 2023",
+   "qualifier": "VRS Europe (Apr. 2026)",
+   "aliases": [
+    "team vitality 2023",
+    "team vitality 2020",
+    "team vitality orig",
+    "team vitality 2018",
+    "team vitality 2021"
+   ]
+  },
+  {
+   "name": "The MongolZ",
+   "template": "the mongolz 2024 03",
+   "qualifier": "VRS Asia (Apr. 2026)",
+   "aliases": [
+    "the mongolz 2024 03",
+    "the mongolz 2024",
+    "the mongolz orig",
+    "the mongolz 2023"
+   ]
+  },
+  {
+   "name": "Off Chops",
+   "template": "thunderdownunder 2026",
+   "qualifier": "VRS Asia (Apr. 2026)",
+   "aliases": [
+    "thunderdownunder 2026",
+    "thunderdownunder orig",
+    "off chops 2026"
+   ]
+  },
+  {
+   "name": "TYLOO",
+   "template": "tyloo 2016",
+   "qualifier": "VRS Asia (Apr. 2026)",
+   "aliases": [
+    "tyloo 2016",
+    "tyloo orig"
+   ]
+  }
+ ],
+ "matches": [
+  {
+   "id": "KvvougeF6g_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 10:30:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "title": "Round 1 Matches",
+    "next": "KvvougeF6g_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "June 2, 2026"
+   },
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 10:30:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "SINNERS Esports",
+     "template": "sinners esports",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Beastik",
+      "SHOCK",
+      "Kisserek",
+      "StressarN",
+      "MoDo"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 11:45:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    },
+    {
+     "name": "Off Chops",
+     "template": "thunderdownunder 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Asap",
+      "TjP",
+      "AliStair",
+      "Dexter",
+      "Liazz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 12:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    },
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0006",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 12:50:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Yxngstxr",
+      "Xfl0ud",
+      "Nilo",
+      "Chr1zN",
+      "Susp"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "sharks esports 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0005",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 13:05:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    },
+    {
+     "name": "NRG",
+     "template": "nrg 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "OSee",
+      "Nitr0",
+      "Br0",
+      "Sonic_(South_African_player)",
+      "Grim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0007",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 14:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "next": "KvvougeF6g_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "Gaimin Gladiators",
+     "template": "gaimin gladiators mar 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JOTA",
+      "NEKIZ",
+      "HEN1",
+      "Luken",
+      "Fer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KvvougeF6g_0008",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 14:25:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 2, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    },
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "NAF",
+      "Ultimate",
+      "Siuhy",
+      "EliGE",
+      "MalbsMd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O64IzCcx0a_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 15:30:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "O64IzCcx0a_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "June 2, 2026"
+   },
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Yxngstxr",
+      "Xfl0ud",
+      "Nilo",
+      "Chr1zN",
+      "Susp"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5gGF3elkYU_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 15:35:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "title": "Round 2 High Matches",
+    "next": "5gGF3elkYU_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "June 2, 2026"
+   },
+   "opponents": [
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    },
+    {
+     "name": "Off Chops",
+     "template": "thunderdownunder 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Asap",
+      "TjP",
+      "AliStair",
+      "Dexter",
+      "Liazz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O64IzCcx0a_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 16:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "next": "O64IzCcx0a_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    },
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O64IzCcx0a_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 16:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "next": "O64IzCcx0a_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "SINNERS Esports",
+     "template": "sinners esports",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Beastik",
+      "SHOCK",
+      "Kisserek",
+      "StressarN",
+      "MoDo"
+     ]
+    },
+    {
+     "name": "NRG",
+     "template": "nrg 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "OSee",
+      "Nitr0",
+      "Br0",
+      "Sonic_(South_African_player)",
+      "Grim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5gGF3elkYU_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 17:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "next": "5gGF3elkYU_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "sharks esports 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5gGF3elkYU_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 18:10:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "next": "5gGF3elkYU_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "O64IzCcx0a_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 18:50:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    },
+    {
+     "name": "Gaimin Gladiators",
+     "template": "gaimin gladiators mar 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JOTA",
+      "NEKIZ",
+      "HEN1",
+      "Luken",
+      "Fer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5gGF3elkYU_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-02 19:30:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 2, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "NAF",
+      "Ultimate",
+      "Siuhy",
+      "EliGE",
+      "MalbsMd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pELTzVa6fs_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 12:30:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "pELTzVa6fs_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "June 3, 2026"
+   },
+   "opponents": [
+    {
+     "name": "NRG",
+     "template": "nrg 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "OSee",
+      "Nitr0",
+      "Br0",
+      "Sonic_(South_African_player)",
+      "Grim"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pELTzVa6fs_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 12:30:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "next": "pELTzVa6fs_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "DENDELE CS",
+     "template": "sharks esports 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pELTzVa6fs_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 13:35:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Off Chops",
+     "template": "thunderdownunder 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Asap",
+      "TjP",
+      "AliStair",
+      "Dexter",
+      "Liazz"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pELTzVa6fs_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 13:40:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "next": "pELTzVa6fs_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "NAF",
+      "Ultimate",
+      "Siuhy",
+      "EliGE",
+      "MalbsMd"
+     ]
+    },
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HxmM41ENhG_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 14:40:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "HxmM41ENhG_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "June 3, 2026"
+   },
+   "opponents": [
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    },
+    {
+     "name": "SINNERS Esports",
+     "template": "sinners esports",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Beastik",
+      "SHOCK",
+      "Kisserek",
+      "StressarN",
+      "MoDo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oyRzkNp9Uq_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 14:50:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "title": "Round 3 High Matches",
+    "next": "oyRzkNp9Uq_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "June 3, 2026"
+   },
+   "opponents": [
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HxmM41ENhG_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 17:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Gaimin Gladiators",
+     "template": "gaimin gladiators mar 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JOTA",
+      "NEKIZ",
+      "HEN1",
+      "Luken",
+      "Fer"
+     ]
+    },
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yxngstxr",
+      "Xfl0ud",
+      "Nilo",
+      "Chr1zN",
+      "Susp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oyRzkNp9Uq_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-03 17:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 3, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JhbTmeLajq_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "JhbTmeLajq_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "June 4, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Off Chops",
+     "template": "thunderdownunder 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Asap",
+      "TjP",
+      "AliStair",
+      "Dexter",
+      "Liazz"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JhbTmeLajq_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "next": "JhbTmeLajq_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "sharks esports 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bcdTRr4WE3_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 14:30:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "title": "Round 4 High Matches",
+    "next": "bcdTRr4WE3_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "June 4, 2026"
+   },
+   "opponents": [
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bcdTRr4WE3_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 15:05:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "next": "bcdTRr4WE3_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    },
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JhbTmeLajq_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 17:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NAF",
+      "Ultimate",
+      "Siuhy",
+      "EliGE",
+      "MalbsMd"
+     ]
+    },
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Yxngstxr",
+      "Xfl0ud",
+      "Nilo",
+      "Chr1zN",
+      "Susp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bcdTRr4WE3_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-04 17:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 4, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "NRG",
+     "template": "nrg 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "OSee",
+      "Nitr0",
+      "Br0",
+      "Sonic_(South_African_player)",
+      "Grim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HpkgPJDmPN_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-05 12:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 5, 2026",
+    "title": "Round 5 Matches",
+    "next": "HpkgPJDmPN_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "June 5, 2026"
+   },
+   "opponents": [
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HpkgPJDmPN_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-05 14:30:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 5, 2026",
+    "next": "HpkgPJDmPN_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "NAF",
+      "Ultimate",
+      "Siuhy",
+      "EliGE",
+      "MalbsMd"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HpkgPJDmPN_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_1",
+   "date": "2026-06-05 17:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 5, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "NRG",
+     "template": "nrg 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "OSee",
+      "Nitr0",
+      "Br0",
+      "Sonic_(South_African_player)",
+      "Grim"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 10:30:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "title": "Round 1 Matches",
+    "next": "Wo6a5JyNoX_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "June 6, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Astralis",
+     "template": "astralis 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Staehr",
+      "Jabbi",
+      "HooXi",
+      "Phzy",
+      "Ryu_(Lithuanian_player)"
+     ]
+    },
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 10:30:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 11:30:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 11:40:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "PaiN Gaming",
+     "template": "pain gaming 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Biguzera",
+      "Snow",
+      "Piriajr",
+      "V$m",
+      "Saffee"
+     ]
+    },
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0005",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 12:40:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0006",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 12:45:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0007",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 13:50:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "next": "Wo6a5JyNoX_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wo6a5JyNoX_0008",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 14:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 6, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    },
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gyNNoNWp1P_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 15:30:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "title": "Round 2 High Matches",
+    "next": "gyNNoNWp1P_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "June 6, 2026"
+   },
+   "opponents": [
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    },
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gyNNoNWp1P_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 15:50:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "next": "gyNNoNWp1P_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Astralis",
+     "template": "astralis 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Staehr",
+      "Jabbi",
+      "HooXi",
+      "Phzy",
+      "Ryu_(Lithuanian_player)"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gyNNoNWp1P_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 16:40:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "next": "gyNNoNWp1P_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    },
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "INFFwc0928_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 16:55:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "INFFwc0928_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "June 6, 2026"
+   },
+   "opponents": [
+    {
+     "name": "PaiN Gaming",
+     "template": "pain gaming 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Biguzera",
+      "Snow",
+      "Piriajr",
+      "V$m",
+      "Saffee"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "INFFwc0928_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 18:10:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "next": "INFFwc0928_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "INFFwc0928_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 18:30:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "next": "INFFwc0928_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "INFFwc0928_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 19:15:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gyNNoNWp1P_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-06 19:40:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 6, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R9Ngm2Qg0u_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 12:30:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "R9Ngm2Qg0u_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "June 7, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R9Ngm2Qg0u_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 12:30:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "next": "R9Ngm2Qg0u_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Astralis",
+     "template": "astralis 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Staehr",
+      "Jabbi",
+      "HooXi",
+      "Phzy",
+      "Ryu_(Lithuanian_player)"
+     ]
+    },
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R9Ngm2Qg0u_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 13:30:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "next": "R9Ngm2Qg0u_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R9Ngm2Qg0u_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 14:25:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VWWkrDVTQq_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 14:40:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "Story"
+     ]
+    },
+    {
+     "name": "PaiN Gaming",
+     "template": "pain gaming 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Biguzera",
+      "Snow",
+      "Piriajr",
+      "V$m",
+      "Saffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VWWkrDVTQq_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 15:20:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "VWWkrDVTQq_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "June 7, 2026"
+   },
+   "opponents": [
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    },
+    {
+     "name": "GamerLegion",
+     "template": "gamerlegion 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Tauson",
+      "PR",
+      "REZ",
+      "Hypex",
+      "Snax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qzltVspwFH_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 17:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "title": "Round 3 High Matches",
+    "next": "qzltVspwFH_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "June 7, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qzltVspwFH_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-07 18:45:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 7, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    },
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yFlnc0qxak_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "yFlnc0qxak_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "June 8, 2026"
+   },
+   "opponents": [
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Brnz4n",
+      "Insani",
+      "Kl1m",
+      "LNZ",
+      "Venomzera"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yFlnc0qxak_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "next": "yFlnc0qxak_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Astralis",
+     "template": "astralis 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Staehr",
+      "Jabbi",
+      "HooXi",
+      "Phzy",
+      "Ryu_(Lithuanian_player)"
+     ]
+    },
+    {
+     "name": "PaiN Gaming",
+     "template": "pain gaming 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Biguzera",
+      "Snow",
+      "Piriajr",
+      "V$m",
+      "Saffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iRc96wPNkJ_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 14:30:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "title": "Round 4 High Matches",
+    "next": "iRc96wPNkJ_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "June 8, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iRc96wPNkJ_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 15:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "next": "iRc96wPNkJ_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yFlnc0qxak_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 17:15:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iRc96wPNkJ_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-08 17:25:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 8, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    },
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21HDAgWhAm_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-09 12:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 9, 2026",
+    "title": "Round 5 Matches",
+    "next": "21HDAgWhAm_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "June 9, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    },
+    {
+     "name": "PaiN Gaming",
+     "template": "pain gaming 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Biguzera",
+      "Snow",
+      "Piriajr",
+      "V$m",
+      "Saffee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21HDAgWhAm_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-09 14:30:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 9, 2026",
+    "next": "21HDAgWhAm_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "TYLOO",
+     "template": "tyloo 2016",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JamYoung",
+      "Moseyuh",
+      "Mercury",
+      "Jee",
+      "Zero_(Su_Jingshen)"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21HDAgWhAm_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_2",
+   "date": "2026-06-09 17:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 9, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BIG",
+     "template": "big 2020",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "Gr1ks",
+      "BlameF",
+      "FaveN"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 09:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "title": "Round 1 Matches",
+    "next": "yuu4bGwqB6_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "June 11, 2026"
+   },
+   "opponents": [
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Mzinho",
+      "Cobrazera"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 09:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "parivision orig",
+     "score": 1,
+     "status": "S",
+     "players": []
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 12:10:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "ApEX",
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz"
+     ]
+    },
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 12:10:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "MOUZ",
+     "template": "mouz 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Torzsi",
+      "XertioN",
+      "Brollan",
+      "Spinx",
+      "Xelex"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0006",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 14:10:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0005",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 15:05:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0008",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 16:30:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuu4bGwqB6_0007",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-11 18:40:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "June 11, 2026",
+    "next": "yuu4bGwqB6_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm9pvqTKV5_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 09:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "title": "Round 2 High Matches",
+    "next": "gm9pvqTKV5_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "June 12, 2026"
+   },
+   "opponents": [
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    },
+    {
+     "name": "MOUZ",
+     "template": "mouz 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Torzsi",
+      "XertioN",
+      "Brollan",
+      "Spinx",
+      "Xelex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuUWzSHLXE_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 09:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "kuUWzSHLXE_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "June 12, 2026"
+   },
+   "opponents": [
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Mzinho",
+      "Cobrazera"
+     ]
+    },
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuUWzSHLXE_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 11:30:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "next": "kuUWzSHLXE_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "parivision orig",
+     "score": 1,
+     "status": "S",
+     "players": []
+    },
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuUWzSHLXE_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 12:10:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "next": "kuUWzSHLXE_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    },
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuUWzSHLXE_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 14:40:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm9pvqTKV5_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 15:10:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "next": "gm9pvqTKV5_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm9pvqTKV5_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 16:45:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "next": "gm9pvqTKV5_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "ApEX",
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm9pvqTKV5_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-12 17:25:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "June 12, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1LUOTFbtdv_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 09:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "1LUOTFbtdv_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "June 13, 2026"
+   },
+   "opponents": [
+    {
+     "name": "B8",
+     "template": "b8",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Npl",
+      "Esenthial",
+      "Alex666",
+      "Kensizor",
+      "S1zzi"
+     ]
+    },
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Yf4zenmi5Q_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 09:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "Yf4zenmi5Q_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "June 13, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Mzinho",
+      "Cobrazera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Yf4zenmi5Q_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 12:15:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "next": "Yf4zenmi5Q_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Yf4zenmi5Q_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 12:20:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "next": "Yf4zenmi5Q_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Yf4zenmi5Q_0004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 14:35:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "ApEX",
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz"
+     ]
+    },
+    {
+     "name": "MOUZ",
+     "template": "mouz 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Torzsi",
+      "XertioN",
+      "Brollan",
+      "Spinx",
+      "Xelex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1LUOTFbtdv_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 15:45:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "parivision orig",
+     "score": 0,
+     "status": "S",
+     "players": []
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7FR3i6IYQW_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 17:40:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7FR3i6IYQW_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-13 18:55:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "June 13, 2026",
+    "title": "Round 3 High Matches",
+    "next": "7FR3i6IYQW_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "June 13, 2026"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j2c2tvWemf_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "j2c2tvWemf_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "June 14, 2026"
+   },
+   "opponents": [
+    {
+     "name": "MOUZ",
+     "template": "mouz 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Torzsi",
+      "XertioN",
+      "Brollan",
+      "Spinx",
+      "Xelex"
+     ]
+    },
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j2c2tvWemf_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 12:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "next": "j2c2tvWemf_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Mzinho",
+      "Cobrazera"
+     ]
+    },
+    {
+     "name": "Monte",
+     "template": "monte 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Gizmy",
+      "Afro",
+      "AZUWU",
+      "Bymas",
+      "Rainwaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zl2aXvMiHz_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 15:20:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "title": "Round 4 High Matches",
+    "next": "zl2aXvMiHz_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "June 14, 2026"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "ApEX",
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zl2aXvMiHz_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 15:20:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "next": "zl2aXvMiHz_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j2c2tvWemf_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 17:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Latto",
+      "Dumau",
+      "Saadzin",
+      "N1ssim",
+      "ArT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zl2aXvMiHz_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-14 17:40:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "June 14, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J3UyVFXv0W_0001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-15 12:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 15, 2026",
+    "title": "Round 5 Matches",
+    "next": "J3UyVFXv0W_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "June 15, 2026"
+   },
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    },
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Mzinho",
+      "Cobrazera"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J3UyVFXv0W_0002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-15 14:30:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 15, 2026",
+    "next": "J3UyVFXv0W_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Cmtry",
+      "Dziugss",
+      "LauNX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J3UyVFXv0W_0003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Stage_3",
+   "date": "2026-06-15 17:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "June 15, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R01-M003",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-18 13:45:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 2,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "U9J2NxNQ87_R02-M002"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "BetBoom Team",
+     "template": "betboom team 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "FL4MUS",
+      "D1Ledez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R01-M004",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-18 17:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 3,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "U9J2NxNQ87_R02-M002"
+   },
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Meyern",
+      "Dgt"
+     ]
+    },
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R01-M001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-19 13:45:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "thirdplace": "",
+    "inheritedheader": "!r3!x",
+    "header": "!r3!x",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "U9J2NxNQ87_R02-M001"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "SunPayus",
+      "Matys",
+      "NertZ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R01-M002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-19 19:25:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 1,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "U9J2NxNQ87_R02-M001"
+   },
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "ApEX",
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R02-M002",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-20 13:45:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "type": "bracket",
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "U9J2NxNQ87_R01-M003",
+     "U9J2NxNQ87_R01-M004"
+    ],
+    "toupper": "U9J2NxNQ87_R01-M003",
+    "bracketindex": 0,
+    "inheritedheader": "!r2!x",
+    "thirdplace": "",
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 1,
+     "roundIndex": 1,
+     "rootIndex": 0,
+     "semanticDepth": 2,
+     "semanticRoundIndex": 1,
+     "depth": 1,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "U9J2NxNQ87_R01-M004",
+    "upperMatchId": "U9J2NxNQ87_R03-M001"
+   },
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "XANTARES",
+      "MAJ3R",
+      "Wicadia",
+      "Woxic",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R02-M001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-20 17:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "type": "bracket",
+    "bracketindex": 0,
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "U9J2NxNQ87_R01-M001",
+     "U9J2NxNQ87_R01-M002"
+    ],
+    "toupper": "U9J2NxNQ87_R01-M001",
+    "thirdplace": "",
+    "inheritedheader": "!r2!x",
+    "header": "!r2!x",
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 1,
+     "rootIndex": 0,
+     "semanticDepth": 2,
+     "semanticRoundIndex": 1,
+     "depth": 1,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "U9J2NxNQ87_R01-M002",
+    "upperMatchId": "U9J2NxNQ87_R03-M001"
+   },
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "srjw8TEfcU_R01-M001",
+   "page": "Intel_Extreme_Masters/2026/Cologne",
+   "date": "2026-06-21 12:30:00",
+   "section": "Results",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 1,
+     "matchIndexInRound": 0,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 1,
+     "semanticRoundIndex": 0,
+     "depth": 0,
+     "roundCount": 1,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "thirdplace": "",
+    "type": "bracket",
+    "inheritedheader": "Showmatch",
+    "header": "Showmatch",
+    "sectionheader": "Showmatch",
+    "bracketreset": "",
+    "bracketType": "Bracket/2",
+    "tolower": "",
+    "bracketindex": 0
+   },
+   "opponents": [
+    {
+     "name": "Team Germany",
+     "template": "team germany",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "TabseN",
+      "JDC",
+      "FaveN",
+      "S1n",
+      "Slaxz-"
+     ]
+    },
+    {
+     "name": "Team Poland",
+     "template": "team poland",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "XKacpersky",
+      "Innocent",
+      "Izak",
+      "SZPERO",
+      "Kisserek"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U9J2NxNQ87_R03-M001",
+   "page": "Intel_Extreme_Masters/2026/Cologne/Playoffs",
+   "date": "2026-06-21 15:00:00",
+   "section": "Results",
+   "bestof": 5,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 2,
+     "rootIndex": 0,
+     "semanticDepth": 1,
+     "semanticRoundIndex": 2,
+     "depth": 0,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "U9J2NxNQ87_R02-M001",
+     "U9J2NxNQ87_R02-M002"
+    ],
+    "toupper": "U9J2NxNQ87_R02-M001",
+    "bracketindex": 0,
+    "inheritedheader": "!r1!x",
+    "header": "!r1!x",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "U9J2NxNQ87_R02-M002",
+    "thirdplace": ""
+   },
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": 3,
+     "status": "S",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    }
+   ]
+  }
+ ]
+}

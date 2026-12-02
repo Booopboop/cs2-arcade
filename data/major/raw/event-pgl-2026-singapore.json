@@ -1,0 +1,5435 @@
+{
+ "event": "PGL/2026/Singapore",
+ "fetchedAt": "2026-11-27T15:23:41.273Z",
+ "stages": {
+  "PGL/2026/Singapore/Stage_1": [
+   {
+    "seed": 1,
+    "name": "Ninjas in Pyjamas",
+    "template": "ninjas in pyjamas 2021"
+   },
+   {
+    "seed": 2,
+    "name": "PARIVISION",
+    "template": "pvision 2026"
+   },
+   {
+    "seed": 3,
+    "name": "HEROIC",
+    "template": "heroic sep 2024"
+   },
+   {
+    "seed": 4,
+    "name": "FaZe Clan",
+    "template": "faze clan 2026"
+   },
+   {
+    "seed": 5,
+    "name": "Team Liquid",
+    "template": "team liquid 2024"
+   },
+   {
+    "seed": 6,
+    "name": "Eternal Fire",
+    "template": "eternal fire 2023"
+   },
+   {
+    "seed": 7,
+    "name": "100 Thieves",
+    "template": "100 thieves 2026"
+   },
+   {
+    "seed": 8,
+    "name": "9z Team",
+    "template": "9z team 2026"
+   },
+   {
+    "seed": 9,
+    "name": "M80",
+    "template": "m80 orig"
+   },
+   {
+    "seed": 10,
+    "name": "DENDELE CS",
+    "template": "dendele cs 2026"
+   },
+   {
+    "seed": 11,
+    "name": "Imperial Esports",
+    "template": "imperial esports 2022"
+   },
+   {
+    "seed": 12,
+    "name": "Wildcard",
+    "template": "wildcard 2024"
+   },
+   {
+    "seed": 13,
+    "name": "BC.Game Esports",
+    "template": "gosh 2026"
+   },
+   {
+    "seed": 14,
+    "name": "FlyQuest",
+    "template": "flyquest 2021"
+   },
+   {
+    "seed": 15,
+    "name": "Chinggis Warriors",
+    "template": "chinggis warriors"
+   },
+   {
+    "seed": 16,
+    "name": "Lynn Vision Gaming",
+    "template": "lynn vision gaming 2024"
+   }
+  ],
+  "PGL/2026/Singapore/Stage_2": [
+   {
+    "seed": 1,
+    "name": "FUT Esports",
+    "template": "fut esports"
+   },
+   {
+    "seed": 2,
+    "name": "Nemiga Gaming",
+    "template": "nemiga gaming 2021"
+   },
+   {
+    "seed": 3,
+    "name": "G2 Esports",
+    "template": "g2 esports 2019"
+   },
+   {
+    "seed": 4,
+    "name": "1w Team",
+    "template": "the one 2026"
+   },
+   {
+    "seed": 5,
+    "name": "Natus Vincere",
+    "template": "natus vincere 2021"
+   },
+   {
+    "seed": 6,
+    "name": "Astralis",
+    "template": "astralis 2020"
+   },
+   {
+    "seed": 7,
+    "name": "The MongolZ",
+    "template": "the mongolz 2024 03"
+   },
+   {
+    "seed": 8,
+    "name": "MIBR",
+    "template": "mibr"
+   },
+   {
+    "seed": 9,
+    "name": "FlyQuest",
+    "template": "flyquest 2021"
+   },
+   {
+    "seed": 10,
+    "name": "Ninjas in Pyjamas",
+    "template": "ninjas in pyjamas 2021"
+   },
+   {
+    "seed": 11,
+    "name": "Team Liquid",
+    "template": "team liquid 2024"
+   },
+   {
+    "seed": 12,
+    "name": "Eternal Fire",
+    "template": "eternal fire 2023"
+   },
+   {
+    "seed": 13,
+    "name": "PARIVISION",
+    "template": "pvision 2026"
+   },
+   {
+    "seed": 14,
+    "name": "Imperial Esports",
+    "template": "imperial esports 2022"
+   },
+   {
+    "seed": 15,
+    "name": "Lynn Vision Gaming",
+    "template": "lynn vision gaming 2024"
+   },
+   {
+    "seed": 16,
+    "name": "100 Thieves",
+    "template": "100 thieves 2026"
+   }
+  ],
+  "PGL/2026/Singapore/Stage_3": [
+   {
+    "seed": 1,
+    "name": "MOUZ",
+    "template": "mouz 2021"
+   },
+   {
+    "seed": 2,
+    "name": "Team Vitality",
+    "template": "team vitality 2023"
+   },
+   {
+    "seed": 3,
+    "name": "FURIA",
+    "template": "furia 2025"
+   },
+   {
+    "seed": 4,
+    "name": "Aurora Gaming",
+    "template": "aurora gaming 2025"
+   },
+   {
+    "seed": 5,
+    "name": "Team Spirit",
+    "template": "team spirit 2022"
+   },
+   {
+    "seed": 6,
+    "name": "BetBoom Team",
+    "template": "bb team 2026"
+   },
+   {
+    "seed": 7,
+    "name": "Team Falcons",
+    "template": "team falcons 2022"
+   },
+   {
+    "seed": 8,
+    "name": "Legacy",
+    "template": "legacy 2023"
+   },
+   {
+    "seed": 9,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 10,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 11,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 12,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 13,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 14,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 15,
+    "name": "TBD",
+    "template": "tbd"
+   },
+   {
+    "seed": 16,
+    "name": "TBD",
+    "template": "tbd"
+   }
+  ]
+ },
+ "participants": [
+  {
+   "name": "100 Thieves",
+   "template": "100 thieves 2026",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "100 thieves 2026",
+    "100 thieves orig"
+   ]
+  },
+  {
+   "name": "9z Team",
+   "template": "9z team 2026",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "9z team 2026",
+    "9z team orig",
+    "9z team 2023",
+    "9z team 2024"
+   ]
+  },
+  {
+   "name": "Astralis",
+   "template": "astralis 2020",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "astralis 2020",
+    "astralis orig"
+   ]
+  },
+  {
+   "name": "Aurora Gaming",
+   "template": "aurora gaming 2025",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "aurora gaming 2025",
+    "aurora gaming orig",
+    "aurora gaming 2023"
+   ]
+  },
+  {
+   "name": "BetBoom Team",
+   "template": "bb team 2026",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "bb team 2026",
+    "betboom team 2024",
+    "betboom team orig"
+   ]
+  },
+  {
+   "name": "Chinggis Warriors",
+   "template": "chinggis warriors",
+   "qualifier": "VRS Asia (Nov. 2026)",
+   "aliases": [
+    "chinggis warriors"
+   ]
+  },
+  {
+   "name": "DENDELE CS",
+   "template": "dendele cs 2026",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "dendele cs 2026",
+    "sharks esports 2026",
+    "sharks esports 2023",
+    "sharks esports 2024",
+    "sharks esports orig"
+   ]
+  },
+  {
+   "name": "Eternal Fire",
+   "template": "eternal fire 2023",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "eternal fire 2023",
+    "eternal fire 2022",
+    "eternal fire orig"
+   ]
+  },
+  {
+   "name": "FaZe Clan",
+   "template": "faze clan 2026",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "faze clan 2026",
+    "faze clan oct 2025",
+    "faze clan 2016",
+    "faze clan 2024",
+    "faze clan 2017",
+    "faze clan 2018",
+    "faze clan 2025",
+    "faze clan 2021",
+    "faze clan nov 2021"
+   ]
+  },
+  {
+   "name": "FlyQuest",
+   "template": "flyquest 2021",
+   "qualifier": "VRS Asia (Nov. 2026)",
+   "aliases": [
+    "flyquest 2021",
+    "flyquest orig"
+   ]
+  },
+  {
+   "name": "FURIA",
+   "template": "furia 2025",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "furia 2025",
+    "furia esports orig",
+    "furia esports 2018"
+   ]
+  },
+  {
+   "name": "FUT Esports",
+   "template": "fut esports",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "fut esports"
+   ]
+  },
+  {
+   "name": "G2 Esports",
+   "template": "g2 esports 2019",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "g2 esports 2019",
+    "gamers2",
+    "g2 esports 2015",
+    "g2 esports 2018"
+   ]
+  },
+  {
+   "name": "BC.Game Esports",
+   "template": "gosh 2026",
+   "qualifier": "VRS Asia (Nov. 2026)",
+   "aliases": [
+    "gosh 2026",
+    "bc.game esports 2026",
+    "bc.game esports nov 2025",
+    "bc.game esports orig",
+    "bc.game esports 2025"
+   ]
+  },
+  {
+   "name": "HEROIC",
+   "template": "heroic sep 2024",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "heroic sep 2024",
+    "heroic 2024",
+    "heroic 2023",
+    "heroic 2018",
+    "heroic 2016",
+    "heroic 2017",
+    "heroic 2019"
+   ]
+  },
+  {
+   "name": "Imperial Esports",
+   "template": "imperial esports 2022",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "imperial esports 2022",
+    "imperial esports 2021",
+    "imperial esports 2025",
+    "imperial e-sports orig",
+    "imperial esports 2019"
+   ]
+  },
+  {
+   "name": "Legacy",
+   "template": "legacy 2023",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "legacy 2023",
+    "fake natty orig"
+   ]
+  },
+  {
+   "name": "Lynn Vision Gaming",
+   "template": "lynn vision gaming 2024",
+   "qualifier": "VRS Asia (Nov. 2026)",
+   "aliases": [
+    "lynn vision gaming 2024",
+    "lynn vision gaming orig",
+    "lynn vision gaming 2020"
+   ]
+  },
+  {
+   "name": "M80",
+   "template": "m80 orig",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "m80 orig",
+    "m80 2024"
+   ]
+  },
+  {
+   "name": "MIBR",
+   "template": "mibr",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "mibr"
+   ]
+  },
+  {
+   "name": "MOUZ",
+   "template": "mouz 2021",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "mouz 2021",
+    "mousesports 2016",
+    "mousesports orig"
+   ]
+  },
+  {
+   "name": "Natus Vincere",
+   "template": "natus vincere 2021",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "natus vincere 2021",
+    "natus vincere 2020",
+    "natus vincere orig"
+   ]
+  },
+  {
+   "name": "Nemiga Gaming",
+   "template": "nemiga gaming 2021",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "nemiga gaming 2021",
+    "nemiga gaming 2020",
+    "nemiga gaming orig"
+   ]
+  },
+  {
+   "name": "Ninjas in Pyjamas",
+   "template": "ninjas in pyjamas 2021",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "ninjas in pyjamas 2021",
+    "ninjas in pyjamas 2005",
+    "ninjas in pyjamas 2017",
+    "ninjas in pyjamas 2012",
+    "ninjas in pyjamas orig"
+   ]
+  },
+  {
+   "name": "PARIVISION",
+   "template": "pvision 2026",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "pvision 2026",
+    "parivision orig"
+   ]
+  },
+  {
+   "name": "Team Falcons",
+   "template": "team falcons 2022",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "team falcons 2022",
+    "falcons esports orig",
+    "falcons esports 2022"
+   ]
+  },
+  {
+   "name": "Team Liquid",
+   "template": "team liquid 2024",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "team liquid 2024",
+    "team liquid 2017",
+    "team liquid 2020",
+    "team liquid 2019",
+    "team liquid orig",
+    "team liquid 2023"
+   ]
+  },
+  {
+   "name": "Team Spirit",
+   "template": "team spirit 2022",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "team spirit 2022",
+    "team spirit 2021",
+    "team spirit orig",
+    "team spirit 2016"
+   ]
+  },
+  {
+   "name": "Team Vitality",
+   "template": "team vitality 2023",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "team vitality 2023",
+    "team vitality 2020",
+    "team vitality orig",
+    "team vitality 2018",
+    "team vitality 2021"
+   ]
+  },
+  {
+   "name": "The MongolZ",
+   "template": "the mongolz 2024 03",
+   "qualifier": "VRS Asia (Nov. 2026)",
+   "aliases": [
+    "the mongolz 2024 03",
+    "the mongolz 2024",
+    "the mongolz orig",
+    "the mongolz 2023"
+   ]
+  },
+  {
+   "name": "1w Team",
+   "template": "the one 2026",
+   "qualifier": "VRS Europe (Nov. 2026)",
+   "aliases": [
+    "the one 2026",
+    "1w team 2025",
+    "1win 2024",
+    "1win orig",
+    "1win team 2024"
+   ]
+  },
+  {
+   "name": "Wildcard",
+   "template": "wildcard 2024",
+   "qualifier": "VRS Americas (Nov. 2026)",
+   "aliases": [
+    "wildcard 2024",
+    "wildcard gaming orig"
+   ]
+  }
+ ],
+ "matches": [
+  {
+   "id": "JRnxESJMIZ_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "JRnxESJMIZ_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "November 30, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "JRnxESJMIZ_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "next": "JRnxESJMIZ_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "JRnxESJMIZ_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "U92u6uwlMA_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "U92u6uwlMA_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "November 29, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "U92u6uwlMA_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "WHzsXjIun9_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "WHzsXjIun9_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "November 29, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "WHzsXjIun9_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "next": "WHzsXjIun9_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "WHzsXjIun9_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "next": "WHzsXjIun9_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "WHzsXjIun9_0004",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "eNLwhjp50T_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "title": "Round 3 High Matches",
+    "next": "eNLwhjp50T_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "November 29, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "eNLwhjp50T_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 29, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "kaPmbCV2mU_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "title": "Round 2 High Matches",
+    "next": "kaPmbCV2mU_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "November 28, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "kaPmbCV2mU_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "next": "kaPmbCV2mU_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "kaPmbCV2mU_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "next": "kaPmbCV2mU_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "kaPmbCV2mU_0004",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "odOTCkwfGX_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "odOTCkwfGX_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "November 28, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "odOTCkwfGX_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "next": "odOTCkwfGX_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "odOTCkwfGX_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "next": "odOTCkwfGX_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "odOTCkwfGX_0004",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 28, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "zB3eEZdwid_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "title": "Round 4 High Matches",
+    "next": "zB3eEZdwid_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "November 30, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "zB3eEZdwid_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "next": "zB3eEZdwid_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "zB3eEZdwid_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 30, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "75GBQNvYqV_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "75GBQNvYqV_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "December 4, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "75GBQNvYqV_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "next": "75GBQNvYqV_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "75GBQNvYqV_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "next": "75GBQNvYqV_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "75GBQNvYqV_0004",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "BNpYwOwObe_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "BNpYwOwObe_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "December 5, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "BNpYwOwObe_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "next": "BNpYwOwObe_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "BNpYwOwObe_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "DQUrheCrcq_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "DQUrheCrcq_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "December 4, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "DQUrheCrcq_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "ThjoCafcYb_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "title": "Round 4 High Matches",
+    "next": "ThjoCafcYb_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "December 5, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "ThjoCafcYb_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "next": "ThjoCafcYb_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "ThjoCafcYb_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "December 5, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "cZX9mejbzu_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "title": "Round 3 High Matches",
+    "next": "cZX9mejbzu_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "December 4, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "cZX9mejbzu_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "December 4, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "title": "Round 1 Matches",
+    "next": "fivDVaXpZu_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "December 2, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "MOUZ",
+     "template": "mouz 2021",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Torzsi",
+      "XertioN",
+      "Spinx",
+      "Xelex",
+      "PR"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Team Vitality",
+     "template": "team vitality 2023",
+     "score": -1,
+     "status": "",
+     "players": [
+      "ZywOo",
+      "FlameZ",
+      "Mezii",
+      "Ropz",
+      "ApEX"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "FURIA",
+     "template": "furia 2025",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Yuurih",
+      "KSCERATO",
+      "FalleN",
+      "Molodoy",
+      "YEKINDAR"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0004",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Aurora Gaming",
+     "template": "aurora gaming 2025",
+     "score": -1,
+     "status": "",
+     "players": [
+      "XANTARES",
+      "Wicadia",
+      "Woxic",
+      "Jimpphat",
+      "Kyxsan"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0005",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Team Spirit",
+     "template": "team spirit 2022",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Magixx",
+      "Zont1x",
+      "Donk",
+      "Sh1ro",
+      "TN1R"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0006",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "BetBoom Team",
+     "template": "bb team 2026",
+     "score": -1,
+     "status": "",
+     "players": [
+      "S1ren",
+      "Zorte",
+      "Magnojez",
+      "Boombl4",
+      "D1Ledez"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0007",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "next": "fivDVaXpZu_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Team Falcons",
+     "template": "team falcons 2022",
+     "score": -1,
+     "status": "",
+     "players": [
+      "NiKo",
+      "TeSeS",
+      "M0NESY",
+      "Kyousuke",
+      "Karrigan"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "fivDVaXpZu_0008",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 1",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "December 2, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Legacy",
+     "template": "legacy 2023",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Latto",
+      "Dumau",
+      "ArT",
+      "Try",
+      "Ksloks"
+     ]
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "nMAS81fhHV_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 6, 2026",
+    "title": "Round 5 Matches",
+    "next": "nMAS81fhHV_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "December 6, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "nMAS81fhHV_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 6, 2026",
+    "next": "nMAS81fhHV_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "nMAS81fhHV_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 6, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "rN0aadHcGr_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "rN0aadHcGr_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "December 3, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "rN0aadHcGr_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "next": "rN0aadHcGr_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "rN0aadHcGr_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "next": "rN0aadHcGr_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "rN0aadHcGr_0004",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "z6CMLNsnXH_0001",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "title": "Round 2 High Matches",
+    "next": "z6CMLNsnXH_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "December 3, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "z6CMLNsnXH_0002",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "next": "z6CMLNsnXH_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "z6CMLNsnXH_0003",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "next": "z6CMLNsnXH_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "z6CMLNsnXH_0004",
+   "page": "PGL/2026/Singapore/Stage_3",
+   "date": "0000-01-01 00:00:00",
+   "section": "Round 2",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "December 3, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R01-M001",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "thirdplace": "",
+    "inheritedheader": "!r3!x",
+    "header": "!r3!x",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "2rF0kBRwaC_R02-M001"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R01-M002",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 1,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "2rF0kBRwaC_R02-M001"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R01-M003",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 2,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "2rF0kBRwaC_R02-M002"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R01-M004",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 3,
+     "roundIndex": 0,
+     "rootIndex": 0,
+     "semanticDepth": 3,
+     "semanticRoundIndex": 0,
+     "depth": 2,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "bracketindex": 0,
+    "inheritedheader": "!r3!x",
+    "thirdplace": "",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "upperMatchId": "2rF0kBRwaC_R02-M002"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R02-M001",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "type": "bracket",
+    "bracketindex": 0,
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "2rF0kBRwaC_R01-M001",
+     "2rF0kBRwaC_R01-M002"
+    ],
+    "toupper": "2rF0kBRwaC_R01-M001",
+    "thirdplace": "",
+    "inheritedheader": "!r2!x",
+    "header": "!r2!x",
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 1,
+     "rootIndex": 0,
+     "semanticDepth": 2,
+     "semanticRoundIndex": 1,
+     "depth": 1,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "2rF0kBRwaC_R01-M002",
+    "upperMatchId": "2rF0kBRwaC_R03-M001"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R02-M002",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "0000-01-01 00:00:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "type": "bracket",
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "2rF0kBRwaC_R01-M003",
+     "2rF0kBRwaC_R01-M004"
+    ],
+    "toupper": "2rF0kBRwaC_R01-M003",
+    "bracketindex": 0,
+    "inheritedheader": "!r2!x",
+    "thirdplace": "",
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 1,
+     "roundIndex": 1,
+     "rootIndex": 0,
+     "semanticDepth": 2,
+     "semanticRoundIndex": 1,
+     "depth": 1,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "2rF0kBRwaC_R01-M004",
+    "upperMatchId": "2rF0kBRwaC_R03-M001"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 04:05:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "title": "Round 1 Matches",
+    "next": "qYes0iRpTj_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "November 24, 2026"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      6,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Nilo",
+      "Chr1zN",
+      "Susp",
+      "Martinez",
+      "Brollan"
+     ]
+    },
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 04:05:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Inferno",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Dgt",
+      "History"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 05:05:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      10
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Ninjas in Pyjamas",
+     "template": "ninjas in pyjamas 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Sjuush",
+      "XKacpersky",
+      "Stavn",
+      "Krimbo",
+      "Adamb"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0004",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 05:25:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    },
+    {
+     "name": "Chinggis Warriors",
+     "template": "chinggis warriors",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "ROUX",
+      "Cool4st",
+      "Sk0R",
+      "Fury5k",
+      "Tikuak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0006",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 06:10:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      13,
+      1
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "NAF",
+      "EliGE",
+      "MalbsMd",
+      "Jorko",
+      "JT"
+     ]
+    },
+    {
+     "name": "BC.Game Esports",
+     "template": "gosh 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "S1mple",
+      "Senzu",
+      "Magisk",
+      "Mzinho",
+      "Asap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0005",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 06:25:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Ancient",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "pvision 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Jame",
+      "XiELO",
+      "Zweih",
+      "FL1T",
+      "HObbit"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "dendele cs 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0007",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 07:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "next": "qYes0iRpTj_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      9,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "FaZe Clan",
+     "template": "faze clan 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Frozen",
+      "Jcobbb",
+      "Twistzz",
+      "JBOEN",
+      "Neityu"
+     ]
+    },
+    {
+     "name": "Wildcard",
+     "template": "wildcard 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Reck",
+      "HexT",
+      "NEMANHA",
+      "Cxzi",
+      "Fr3nd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qYes0iRpTj_0008",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 07:20:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 24, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      7,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Eternal Fire",
+     "template": "eternal fire 2023",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "JottAAA",
+      "Regali",
+      "MisteM",
+      "Kvem",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "AliStair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JRTmcHTDxV_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 08:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "title": "Round 2 Low Matches",
+    "next": "JRTmcHTDxV_0002",
+    "matchIndex": 1,
+    "bracketindex": 2,
+    "type": "matchlist",
+    "header": "November 24, 2026"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Nilo",
+      "Chr1zN",
+      "Susp",
+      "Martinez",
+      "Brollan"
+     ]
+    },
+    {
+     "name": "Chinggis Warriors",
+     "template": "chinggis warriors",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "ROUX",
+      "Cool4st",
+      "Sk0R",
+      "Fury5k",
+      "Tikuak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP7mmVSfz0_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 08:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "title": "Round 2 High Matches",
+    "next": "LP7mmVSfz0_0002",
+    "matchIndex": 1,
+    "bracketindex": 1,
+    "type": "matchlist",
+    "header": "November 24, 2026"
+   },
+   "games": [
+    {
+     "map": "Ancient",
+     "scores": [
+      13,
+      10
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Ninjas in Pyjamas",
+     "template": "ninjas in pyjamas 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Sjuush",
+      "XKacpersky",
+      "Stavn",
+      "Krimbo",
+      "Adamb"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JRTmcHTDxV_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 09:40:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "next": "JRTmcHTDxV_0003",
+    "matchIndex": 2,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      8,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Dgt",
+      "History"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP7mmVSfz0_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 09:50:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "next": "LP7mmVSfz0_0003",
+    "matchIndex": 2,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    },
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JRTmcHTDxV_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 10:45:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "next": "JRTmcHTDxV_0004",
+    "matchIndex": 3,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Anubis",
+     "scores": [
+      13,
+      8
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Eternal Fire",
+     "template": "eternal fire 2023",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "JottAAA",
+      "Regali",
+      "MisteM",
+      "Kvem",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "dendele cs 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP7mmVSfz0_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 11:00:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "next": "LP7mmVSfz0_0004",
+    "matchIndex": 3,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      9,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "pvision 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Jame",
+      "XiELO",
+      "Zweih",
+      "FL1T",
+      "HObbit"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "AliStair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP7mmVSfz0_0004",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 11:55:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "matchIndex": 4,
+    "bracketindex": 1,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      8
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "NAF",
+      "EliGE",
+      "MalbsMd",
+      "Jorko",
+      "JT"
+     ]
+    },
+    {
+     "name": "Wildcard",
+     "template": "wildcard 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Reck",
+      "HexT",
+      "NEMANHA",
+      "Cxzi",
+      "Fr3nd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JRTmcHTDxV_0004",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-24 12:10:00",
+   "section": "Round 2",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 2,
+    "inheritedheader": "November 24, 2026",
+    "matchIndex": 4,
+    "bracketindex": 2,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "FaZe Clan",
+     "template": "faze clan 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Frozen",
+      "Jcobbb",
+      "Twistzz",
+      "JBOEN",
+      "Neityu"
+     ]
+    },
+    {
+     "name": "BC.Game Esports",
+     "template": "gosh 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "S1mple",
+      "Senzu",
+      "Magisk",
+      "Mzinho",
+      "Asap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1vWNDspyrc_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 06:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "title": "Round 3 Mid Matches",
+    "next": "1vWNDspyrc_0002",
+    "matchIndex": 1,
+    "bracketindex": 4,
+    "type": "matchlist",
+    "header": "November 25, 2026"
+   },
+   "games": [
+    {
+     "map": "Inferno",
+     "scores": [
+      10,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Nilo",
+      "Chr1zN",
+      "Susp",
+      "Martinez",
+      "Brollan"
+     ]
+    },
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1vWNDspyrc_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 06:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "next": "1vWNDspyrc_0003",
+    "matchIndex": 2,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Eternal Fire",
+     "template": "eternal fire 2023",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "JottAAA",
+      "Regali",
+      "MisteM",
+      "Kvem",
+      "Soulfly"
+     ]
+    },
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1vWNDspyrc_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 07:00:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "next": "1vWNDspyrc_0004",
+    "matchIndex": 3,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      8,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Wildcard",
+     "template": "wildcard 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Reck",
+      "HexT",
+      "NEMANHA",
+      "Cxzi",
+      "Fr3nd"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1vWNDspyrc_0004",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 07:10:00",
+   "section": "Round 3",
+   "bestof": 1,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "matchIndex": 4,
+    "bracketindex": 4,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      10
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "PARIVISION",
+     "template": "pvision 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Jame",
+      "XiELO",
+      "Zweih",
+      "FL1T",
+      "HObbit"
+     ]
+    },
+    {
+     "name": "FaZe Clan",
+     "template": "faze clan 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Frozen",
+      "Jcobbb",
+      "Twistzz",
+      "JBOEN",
+      "Neityu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bwmnugQQgC_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 08:05:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "title": "Round 3 Low Matches",
+    "next": "bwmnugQQgC_0002",
+    "matchIndex": 1,
+    "bracketindex": 5,
+    "type": "matchlist",
+    "header": "November 25, 2026"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      5
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      13,
+      7
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "9z Team",
+     "template": "9z team 2026",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Dgt",
+      "History"
+     ]
+    },
+    {
+     "name": "DENDELE CS",
+     "template": "dendele cs 2026",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Gafolo",
+      "Rdnzao",
+      "Doc",
+      "Koala",
+      "Maxxkor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8G2UXTP8Mk_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 08:30:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "title": "Round 3 High Matches",
+    "next": "8G2UXTP8Mk_0002",
+    "matchIndex": 1,
+    "bracketindex": 3,
+    "type": "matchlist",
+    "header": "November 25, 2026"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      9,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "AliStair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bwmnugQQgC_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 10:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "matchIndex": 2,
+    "bracketindex": 5,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Ancient",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Nuke",
+     "scores": [
+      10,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "BC.Game Esports",
+     "template": "gosh 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "S1mple",
+      "Senzu",
+      "Magisk",
+      "Mzinho",
+      "Asap"
+     ]
+    },
+    {
+     "name": "Chinggis Warriors",
+     "template": "chinggis warriors",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "ROUX",
+      "Cool4st",
+      "Sk0R",
+      "Fury5k",
+      "Tikuak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8G2UXTP8Mk_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-25 11:00:00",
+   "section": "Round 3",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 3,
+    "inheritedheader": "November 25, 2026",
+    "matchIndex": 2,
+    "bracketindex": 3,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Inferno",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Ancient",
+     "scores": [
+      13,
+      8
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Ninjas in Pyjamas",
+     "template": "ninjas in pyjamas 2021",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Sjuush",
+      "XKacpersky",
+      "Stavn",
+      "Krimbo",
+      "Adamb"
+     ]
+    },
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "NAF",
+      "EliGE",
+      "MalbsMd",
+      "Jorko",
+      "JT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PqjSMr1RRE_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 06:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "title": "Round 4 Low Matches",
+    "next": "PqjSMr1RRE_0002",
+    "matchIndex": 1,
+    "bracketindex": 7,
+    "type": "matchlist",
+    "header": "November 26, 2026"
+   },
+   "games": [
+    {
+     "map": "Mirage",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Ancient",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Nuke",
+     "scores": [
+      13,
+      3
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Nilo",
+      "Chr1zN",
+      "Susp",
+      "Martinez",
+      "Brollan"
+     ]
+    },
+    {
+     "name": "FaZe Clan",
+     "template": "faze clan 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Frozen",
+      "Jcobbb",
+      "Twistzz",
+      "JBOEN",
+      "Neityu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TbId6m7sSx_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 06:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "title": "Round 4 High Matches",
+    "next": "TbId6m7sSx_0002",
+    "matchIndex": 1,
+    "bracketindex": 6,
+    "type": "matchlist",
+    "header": "November 26, 2026"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Anubis",
+     "scores": [
+      3,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      4,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "Eternal Fire",
+     "template": "eternal fire 2023",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "JottAAA",
+      "Regali",
+      "MisteM",
+      "Kvem",
+      "Soulfly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TbId6m7sSx_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 08:50:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "next": "TbId6m7sSx_0003",
+    "matchIndex": 2,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Ancient",
+     "scores": [
+      7,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Dust II",
+     "scores": [
+      10,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    },
+    {
+     "name": "PARIVISION",
+     "template": "pvision 2026",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Jame",
+      "XiELO",
+      "Zweih",
+      "FL1T",
+      "HObbit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PqjSMr1RRE_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 09:00:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "next": "PqjSMr1RRE_0003",
+    "matchIndex": 2,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      5,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Ancient",
+     "scores": [
+      13,
+      5
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    },
+    {
+     "name": "9z Team",
+     "template": "9z team 2026",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Max",
+      "HUASOPEEK",
+      "Luchov",
+      "Dgt",
+      "History"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TbId6m7sSx_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 11:20:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "matchIndex": 3,
+    "bracketindex": 6,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Anubis",
+     "scores": [
+      7,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      13,
+      16
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    },
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "NAF",
+      "EliGE",
+      "MalbsMd",
+      "Jorko",
+      "JT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PqjSMr1RRE_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-26 12:05:00",
+   "section": "Round 4",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 4,
+    "inheritedheader": "November 26, 2026",
+    "matchIndex": 3,
+    "bracketindex": 7,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      7
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Nuke",
+     "scores": [
+      19,
+      16
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Wildcard",
+     "template": "wildcard 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Reck",
+      "HexT",
+      "NEMANHA",
+      "Cxzi",
+      "Fr3nd"
+     ]
+    },
+    {
+     "name": "Chinggis Warriors",
+     "template": "chinggis warriors",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "ROUX",
+      "Cool4st",
+      "Sk0R",
+      "Fury5k",
+      "Tikuak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CucMSaqzMZ_0001",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-27 06:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "November 27, 2026",
+    "title": "Round 5 Matches",
+    "next": "CucMSaqzMZ_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "November 27, 2026"
+   },
+   "games": [
+    {
+     "map": "Nuke",
+     "scores": [
+      13,
+      11
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      6
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    },
+    {
+     "name": "HEROIC",
+     "template": "heroic sep 2024",
+     "score": 0,
+     "status": "S",
+     "players": [
+      "Nilo",
+      "Chr1zN",
+      "Susp",
+      "Martinez",
+      "Brollan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CucMSaqzMZ_0002",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-27 08:30:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 1,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "November 27, 2026",
+    "next": "CucMSaqzMZ_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      13,
+      11
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Mirage",
+     "scores": [
+      11,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Cache",
+     "scores": [
+      13,
+      8
+     ],
+     "winner": 1
+    }
+   ],
+   "opponents": [
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    },
+    {
+     "name": "Wildcard",
+     "template": "wildcard 2024",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Reck",
+      "HexT",
+      "NEMANHA",
+      "Cxzi",
+      "Fr3nd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CucMSaqzMZ_0003",
+   "page": "PGL/2026/Singapore/Stage_1",
+   "date": "2026-11-27 12:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": true,
+   "winner": 2,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "November 27, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [
+    {
+     "map": "Dust II",
+     "scores": [
+      6,
+      13
+     ],
+     "winner": 2
+    },
+    {
+     "map": "Inferno",
+     "scores": [
+      13,
+      10
+     ],
+     "winner": 1
+    },
+    {
+     "map": "Mirage",
+     "scores": [
+      5,
+      13
+     ],
+     "winner": 2
+    }
+   ],
+   "opponents": [
+    {
+     "name": "M80",
+     "template": "m80 orig",
+     "score": 1,
+     "status": "S",
+     "players": [
+      "Swisher",
+      "Slaxz-",
+      "S1n",
+      "Lake",
+      "JBa"
+     ]
+    },
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": 2,
+     "status": "S",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 04:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "title": "Round 1 Matches",
+    "next": "JJoJs0a1bp_0002",
+    "matchIndex": 1,
+    "bracketindex": 0,
+    "type": "matchlist",
+    "header": "November 28, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "FUT Esports",
+     "template": "fut esports",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Dem0n",
+      "Krabeni",
+      "Dziugss",
+      "Xfl0ud",
+      "SunPayus"
+     ]
+    },
+    {
+     "name": "FlyQuest",
+     "template": "flyquest 2021",
+     "score": -1,
+     "status": "",
+     "players": [
+      "INS",
+      "Vexite",
+      "Nettik",
+      "Jks",
+      "AliStair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 04:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0003",
+    "matchIndex": 2,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "The MongolZ",
+     "template": "the mongolz 2024 03",
+     "score": -1,
+     "status": "",
+     "players": [
+      "BLitz",
+      "Techno4K",
+      "910",
+      "Cobrazera",
+      "Nin9"
+     ]
+    },
+    {
+     "name": "Lynn Vision Gaming",
+     "template": "lynn vision gaming 2024",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Westmelon",
+      "Z4kr",
+      "EmiliaQAQ",
+      "Starry",
+      "C4LLM3SU3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 05:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0004",
+    "matchIndex": 3,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Nemiga Gaming",
+     "template": "nemiga gaming 2021",
+     "score": -1,
+     "status": "",
+     "players": [
+      "KhaN",
+      "SYPH0",
+      "KaiR0N-",
+      "Robo",
+      "Xant3r"
+     ]
+    },
+    {
+     "name": "Ninjas in Pyjamas",
+     "template": "ninjas in pyjamas 2021",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Sjuush",
+      "XKacpersky",
+      "Stavn",
+      "Krimbo",
+      "Adamb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0004",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 05:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0005",
+    "matchIndex": 4,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Astralis",
+     "template": "astralis 2020",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Staehr",
+      "Phzy",
+      "Ryu_(Lithuanian_player)",
+      "Siuhy",
+      "Anlelele"
+     ]
+    },
+    {
+     "name": "Imperial Esports",
+     "template": "imperial esports 2022",
+     "score": -1,
+     "status": "",
+     "players": [
+      "VINI",
+      "Noway",
+      "Chelo",
+      "Decenty",
+      "Saadzin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0005",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 06:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0006",
+    "matchIndex": 5,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "G2 Esports",
+     "template": "g2 esports 2019",
+     "score": -1,
+     "status": "",
+     "players": [
+      "HuNter-",
+      "HeavyGod",
+      "Matys",
+      "NertZ",
+      "R1nkle"
+     ]
+    },
+    {
+     "name": "Team Liquid",
+     "template": "team liquid 2024",
+     "score": -1,
+     "status": "",
+     "players": [
+      "NAF",
+      "EliGE",
+      "MalbsMd",
+      "Jorko",
+      "JT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0006",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 06:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0007",
+    "matchIndex": 6,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "1w Team",
+     "template": "the one 2026",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Nafany",
+      "Ax1Le",
+      "ArtFr0st",
+      "Fame",
+      "BELCHONOKK"
+     ]
+    },
+    {
+     "name": "Eternal Fire",
+     "template": "eternal fire 2023",
+     "score": -1,
+     "status": "",
+     "players": [
+      "JottAAA",
+      "Regali",
+      "MisteM",
+      "Kvem",
+      "Soulfly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0007",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 07:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "next": "JJoJs0a1bp_0008",
+    "matchIndex": 7,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "Natus Vincere",
+     "template": "natus vincere 2021",
+     "score": -1,
+     "status": "",
+     "players": [
+      "B1t",
+      "Aleksib",
+      "IM",
+      "W0nderful",
+      "Makazze"
+     ]
+    },
+    {
+     "name": "PARIVISION",
+     "template": "pvision 2026",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Jame",
+      "XiELO",
+      "Zweih",
+      "FL1T",
+      "HObbit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JJoJs0a1bp_0008",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-11-28 07:00:00",
+   "section": "Round 1",
+   "bestof": 1,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 1,
+    "inheritedheader": "November 28, 2026",
+    "matchIndex": 8,
+    "bracketindex": 0,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "MIBR",
+     "template": "mibr",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Insani",
+      "LNZ",
+      "Venomzera",
+      "Nqz",
+      "Tomaszin"
+     ]
+    },
+    {
+     "name": "100 Thieves",
+     "template": "100 thieves 2026",
+     "score": -1,
+     "status": "",
+     "players": [
+      "Rain",
+      "Poiii",
+      "Sirah",
+      "Dev1ce",
+      "Gizmy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JYUxtaSXrS_0001",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-12-01 06:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 1, 2026",
+    "title": "Round 5 Matches",
+    "next": "JYUxtaSXrS_0002",
+    "matchIndex": 1,
+    "bracketindex": 8,
+    "type": "matchlist",
+    "header": "December 1, 2026"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "JYUxtaSXrS_0002",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-12-01 08:30:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 1, 2026",
+    "next": "JYUxtaSXrS_0003",
+    "matchIndex": 2,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "JYUxtaSXrS_0003",
+   "page": "PGL/2026/Singapore/Stage_2",
+   "date": "2026-12-01 11:00:00",
+   "section": "Round 5",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "groupRoundIndex": 5,
+    "inheritedheader": "December 1, 2026",
+    "matchIndex": 3,
+    "bracketindex": 8,
+    "type": "matchlist"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_RxMTP",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "2026-12-13 06:30:00",
+   "section": "Results",
+   "bestof": 3,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [],
+    "type": "bracket",
+    "bracketsection": "upper",
+    "lowerMatchIds": [],
+    "toupper": "",
+    "coordinates": {
+     "sectionCount": 1,
+     "depthCount": 1,
+     "matchIndexInRound": 1,
+     "roundIndex": 2,
+     "rootIndex": 1,
+     "semanticRoundIndex": 2,
+     "depth": 0,
+     "sectionIndex": 0,
+     "roundCount": 3
+    },
+    "inheritedheader": "!tp",
+    "header": "!tp",
+    "thirdplace": "",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "",
+    "bracketindex": 0
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  },
+  {
+   "id": "2rF0kBRwaC_R03-M001",
+   "page": "PGL/2026/Singapore/Playoffs",
+   "date": "2026-12-13 10:00:00",
+   "section": "Results",
+   "bestof": 5,
+   "finished": false,
+   "winner": 0,
+   "bracket": {
+    "loweredges": [
+     {
+      "opponentIndex": 0,
+      "lowerMatchIndex": 0
+     },
+     {
+      "opponentIndex": 1,
+      "lowerMatchIndex": 1
+     }
+    ],
+    "coordinates": {
+     "sectionIndex": 0,
+     "depthCount": 3,
+     "matchIndexInRound": 0,
+     "roundIndex": 2,
+     "rootIndex": 0,
+     "semanticDepth": 1,
+     "semanticRoundIndex": 2,
+     "depth": 0,
+     "roundCount": 3,
+     "sectionCount": 1
+    },
+    "bracketsection": "upper",
+    "lowerMatchIds": [
+     "2rF0kBRwaC_R02-M001",
+     "2rF0kBRwaC_R02-M002"
+    ],
+    "toupper": "2rF0kBRwaC_R02-M001",
+    "bracketindex": 0,
+    "inheritedheader": "!r1!x",
+    "header": "!r1!x",
+    "type": "bracket",
+    "bracketreset": "",
+    "bracketType": "Bracket/8",
+    "tolower": "2rF0kBRwaC_R02-M002",
+    "thirdplace": "2rF0kBRwaC_RxMTP"
+   },
+   "games": [],
+   "opponents": [
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    },
+    {
+     "name": "",
+     "template": "",
+     "score": -1,
+     "status": "",
+     "players": []
+    }
+   ]
+  }
+ ]
+}
